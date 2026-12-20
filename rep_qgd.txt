@@ -1,0 +1,97 @@
+@opening qgd | black | Queen's Gambit Declined
+@idea
+Against 1.d4 you play ...d5 and meet 2.c4 with 2...e6, refusing the pawn and keeping a rock-solid centre. Your pieces develop naturally (...Nf6, ...Be7, ...O-O, ...Nbd7, ...c6) and you aim to free your game with the thematic breaks ...dxc4 and ...e5 or ...c5. The price is a passive light-squared bishop on c8 for a long time, which you solve with the Capablanca freeing manoeuvre (...Nd5 and ...e5) or with ...b6 and ...Bb7. It is one of the most classical and reliable defences: few forcing lines, many strategic ideas.
+Source note: moves are machine-checked for legality. The first moves of the Orthodox (4.Bg5 Be7 5.e3 O-O 6.Nf3 Nbd7 7.Rc1 c6 8.Bd3), Tartakower (6...h6 7.Bh4 b6), Lasker (6...h6 7.Bh4 Ne4 8.Bxe7 Qxe7), Exchange (4.cxd5 exd5 5.Bg5), Ragozin (4.Nf3 Bb4) and Cambridge Springs (4.Bg5 Nbd7 5.e3 c6 6.Nf3 Qa5, with 7.Nd2 and 7.cxd5 Nxd5 8.Qd2 Bb4 9.Rc1) were checked against published sources; the later moves of each line and all explanations come from my own chess knowledge, so use the Lichess opening explorer for the end of a line.
+@plans
+- Orthodox: castle, play ...Nbd7 and ...c6, trade a pair of knights with ...Nd5 if possible and free the bishop with ...e5 or ...b6 and ...Bb7.
+- Tartakower and Lasker: use ...h6 to question the Bg5; play ...b6 and ...Bb7 (Tartakower) or ...Ne4 and ...dxc4 (Lasker) to solve the problem bishop.
+- Exchange: expect the minority attack by White (b4-b5); meet it with ...Nf8-e6 or ...Ne4 trades and your own kingside play.
+- Cambridge Springs: use ...Qa5 and ...Bb4 to pin and pressure the Nc3; avoid the move-order traps.
+- Ragozin: pin the Nc3 with ...Bb4 and fight for the centre with ...dxc4, ...O-O and ...c5.
+@structure
+- Pawns d5-e6 against d4-c4: a solid but slightly cramped centre; your bishop on c8 is the problem piece.
+- After the exchange on d5 the structure becomes symmetrical (exd5) with open files for White's minority attack.
+- In the Ragozin and Cambridge Springs you accept doubled pawns or slight weaknesses for active piece play.
+@keysquares
+- e4: the square you want to control with ...Nf6 and ...Nd7; if White gets e4 with e3-e4 your game becomes passive.
+- d5 and e5: your central pawn and the break square; ...e5 frees your game.
+- c4 and b5: queenside squares in the Exchange minority attack.
+- f5 and h5: kingside squares where your pieces can attack after trading White's dark bishop.
+@endgames
+- QGD endgames are solid and equal; the isolated-pawn structures that arise after ...c5 are fine if you keep activity.
+- In the Exchange, minority-attack endgames favour White if you let the queenside pawns trade; keep pieces active instead.
+@mistakes
+- Playing ...c5 too early and ending up with an isolated pawn without activity.
+- Moving the Nd7 before ...c6 and allowing cxd5 with tricks against the pinned Nf6.
+- Underestimating the pin on the Nf6 after Bg5 (Bxf6 and Nxd5 tactics).
+- Falling for 9.Bd3?? tricks in the Cambridge Springs because you misjudged the pin (see the trap line).
+@motifs
+- The Capablanca trade ...Nd5 and ...Nxc3 to relieve the cramped position.
+- ...Ne4 hit on the pinned structure with Bxe7 and Qxe7 trades in the Lasker.
+- The pin Qa5 and Bb4 against the Nc3 in the Cambridge Springs.
+- Minority attack b4-b5 and the defensive ...Nf8-e6 manoeuvre.
+@themes
+Queens_Gambit_Declined | Queen's Gambit Declined puzzles | Lichess puzzles from QGD games (opening-specific set)
+pin | Pin | Bg5 pins and Bb4 pins on the Nc3
+fork | Fork | Knight forks after ...Nxc3 and ...dxc4 trades
+hangingPiece | Hanging piece | Loose pieces after Bxf6 and cxd5 exchanges
+sacrifice | Sacrifice | Piece sacrifices around the pinned Nf6
+discoveredAttack | Discovered attack | The Qa5 discovery in the Cambridge Springs
+@line qgd-orthodox | main | Orthodox Defence: 4.Bg5 Be7 5.e3 O-O 6.Nf3 Nbd7 7.Rc1 c6 8.Bd3 | positional,solid,easy | The classical way to handle the Bg5 pin: you castle, wait for the right moment and free your game with the Capablanca manoeuvre. | Pick it as your main answer to 4.Bg5.
+1.d4 {White takes the centre.} d5 {You answer symmetrically.}
+2.c4 {The Queen's Gambit: White offers a pawn.} e6 {The Declined: you keep a solid centre and refuse the pawn.}
+3.Nc3 Nf6 {You develop and increase control of e4 and d5.}
+4.Bg5 Be7 {You unpin and prepare to castle.}
+5.e3 O-O {You castle: the king is safe before the centre opens.}
+6.Nf3 Nbd7 {You develop the knight and prepare ...c6.}
+7.Rc1 c6 {You support d5 solidly and prepare ...dxc4.}
+8.Bd3 dxc4 {You take the pawn: White's bishop must recapture and you gain a tempo for ...Nd5.}
+9.Bxc4 Nd5 {The Capablanca freeing manoeuvre: you trade a pair of pieces to relieve the cramped position.}
+10.Bxe7 Qxe7 {You recapture with the queen and the dark-squared bishops are traded.}
+11.O-O Nxc3 {You trade another knight.} 12.Rxc3 e5 {Plan from here: the freeing break ...e5 gives you an active game; White has some pressure but you have no weaknesses and the position is equal. Continue the theory in the explorer.}
+@line qgd-tartakower | main | Tartakower: 6...h6 7.Bh4 b6 8.cxd5 Nxd5 9.Bxe7 Qxe7 10.Nxd5 exd5 | positional,solid | You ask the bishop with ...h6 and then play ...b6 and ...Bb7, solving the bishop problem with a long strategic fight. | Pick it as your main reply to 6.Nf3 if you want the classical Tartakower plans.
+1.d4 d5 2.c4 e6 3.Nc3 Nf6 4.Bg5 Be7 5.e3 O-O 6.Nf3
+h6 {You ask the bishop at once: you gain a tempo on the Bg5.}
+7.Bh4 b6 {The Tartakower move: you prepare ...Bb7 and ...Ne4 or ...dxc4 ideas.}
+8.cxd5 Nxd5 {You recapture with the knight, relieving the pin.}
+9.Bxe7 Qxe7 {You trade the dark bishops and relieve the cramped position.}
+10.Nxd5 exd5 {You recapture with the pawn: the position is solid and your bishop will go to b7 or e6.}
+11.Rc1 Be6 {Plan from here: you develop the bishop and play ...c5 or ...a6, avoiding the minority attack; this is a classical position where understanding beats memory. Continue the theory in the explorer.}
+@line qgd-lasker | main | Lasker Defence: 6...h6 7.Bh4 Ne4 8.Bxe7 Qxe7 | positional,solid | A simplifying idea: you trade a pair of pieces with ...Ne4 and equalise easily. | Pick it if you want a simpler, more forcing equaliser than the Tartakower.
+1.d4 d5 2.c4 e6 3.Nc3 Nf6 4.Bg5 Be7 5.e3 O-O 6.Nf3 h6 7.Bh4
+Ne4 {The Lasker Defence: you hit the Bh4 and the c3 knight and aim to trade pieces.}
+8.Bxe7 Qxe7 {You recapture and the pin is gone.}
+9.cxd5 Nxc3 {You trade the knights and double White's pawns.}
+10.bxc3 exd5 {You recapture with the pawn and open the queen's diagonal.}
+11.Qb3 Rd8 {You protect the d-pawn and prepare ...c6 or ...Nc6 ideas.}
+12.c4 dxc4 {You take the pawn and open your game.} 13.Bxc4 Nc6 {Plan from here: you develop with ...Nc6 and ...Nb4 or ...Na5; you have simplified and equalised, so continue the exact theory in the explorer.}
+@line qgd-exchange | main | Exchange: 4.cxd5 exd5 5.Bg5 Be7 | positional | White exchanges on d5 and aims for a minority attack; you play a solid defence and your own kingside plans. | Pick it as your answer to 4.cxd5.
+1.d4 d5 2.c4 e6 3.Nc3 Nf6 4.cxd5 {White exchanges: the structure becomes symmetrical.} exd5 {You recapture with the e-pawn and open the bishop on c8.}
+5.Bg5 Be7 {You unpin and prepare to castle.}
+6.e3 c6 {You support d5 and prepare ...Nbd7.}
+7.Bd3 Nbd7 {You develop the knight.}
+8.Qc2 O-O {You castle.}
+9.Nge2 Re8 {You prepare ...Nf8 and ...Ne6 or ...Ne4 trades.}
+10.O-O Nf8 {Plan from here: you defend the queenside against the minority attack with ...Ne6 or ...Ne4 trades and aim for kingside play; the structure is symmetrical and equal.}
+@line qgd-ragozin | side | Ragozin: 4.Nf3 Bb4 | positional,complex | You pin the Nc3 and fight for the centre; the lines are sharp and need exact move orders. | Know it: the main reply to 4.Nf3.
+1.d4 d5 2.c4 e6 3.Nc3 Nf6 4.Nf3
+Bb4 {The Ragozin: you pin the Nc3 and stop e4.}
+5.Bg5 h6 {Plan from here: you ask the bishop and continue with ...dxc4 or ...O-O, ...c5 and ...Nbd7; the Ragozin is a deep theory, so build it from the explorer.}
+@line qgd-cambridge | main | Cambridge Springs: 4...Nbd7 5.e3 c6 6.Nf3 Qa5 7.Nd2 Bb4 8.Qc2 O-O | tactical,complex | You prepare ...Qa5 and ...Bb4 to pin the Nc3: very active play and a famous trap. | Pick it as your answer to 4.Bg5 if you like tactics.
+1.d4 d5 2.c4 e6 3.Nc3 Nf6 4.Bg5
+Nbd7 {The Cambridge Springs setup: you develop the knight and prepare ...c6 and ...Qa5.}
+5.e3 c6 {You support d5 and prepare ...Qa5.}
+6.Nf3 Qa5 {The queen eyes the Bg5 along the fifth rank (and the Nc3 with ...Bb4): ...dxc4 will open the rank with a threat.}
+7.Nd2 Bb4 {You add a second pin on the Nc3.}
+8.Qc2 O-O {You castle and keep the pressure. Plan from here: you aim at the weakness on c3 and the pinned structure; if White blunders with 9.Bd3?? you win a piece (see the trap line).}
+@line qgd-cambridge-trap | trap | Cambridge Springs trap: 9.Bd3?? dxc4 10.Bxf6 cxd3 11.Qxd3 Nxf6 | tactical,easy | A famous trap: after 9.Bd3?? you win a piece with ...dxc4. | Know it: the trap you hope White falls into.
+1.d4 d5 2.c4 e6 3.Nc3 Nf6 4.Bg5 Nbd7 5.e3 c6 6.Nf3 Qa5 7.Nd2 Bb4 8.Qc2 O-O
+9.Bd3 {The mistake: White ignores the discovered attack.}
+dxc4 {You take: the pawn attacks the Bd3 and opens the fifth rank, so your queen also attacks the Bg5, which is already attacked by the Nf6.}
+10.Bxf6 cxd3 {You capture the bishop.}
+11.Qxd3 Nxf6 {You recapture the bishop and are a clean piece up. Plan from here: finish development carefully and trade pieces.}
+@line qgd-cambridge-cxd5 | side | Cambridge Springs: 7.cxd5 Nxd5 8.Qd2 Bb4 9.Rc1 | positional | White resolves the tension with cxd5; you recapture and keep the pin. | Know it: a common practical reply to ...Qa5.
+1.d4 d5 2.c4 e6 3.Nc3 Nf6 4.Bg5 Nbd7 5.e3 c6 6.Nf3 Qa5
+7.cxd5 {White resolves the central tension.}
+Nxd5 {You recapture with the knight and relieve the pin.}
+8.Qd2 Bb4 {You pin the Nc3 again.} 9.Rc1 {Plan from here: you continue with ...O-O, ...Ne4 or ...Nxc3 and keep the initiative; White has slightly more space but you have easy development.}

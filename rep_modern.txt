@@ -1,0 +1,80 @@
+@opening modern | white | Modern Defense
+@idea
+After 1.e4 g6 2.d4 Bg7, Black delays ...Nf6 and allows White to build a centre. You can use a flexible setup with Nc3, Be3 and Qd2, or the more direct f4 system. The key distinction from the Pirc is Black's move order: ...Nf6 has not yet been played, so White can sometimes occupy e4 and d4 without being challenged immediately.
+Source note: these are practical repertoire routes. Use the Lichess opening explorer to check exact theory beyond the final positions.
+@plans
+- Develop Nc3 and Be3, then choose Qd2 and f3 or Nf3 and Be2 according to Black's setup.
+- If Black plays ...a6 and ...b5, consider a4 to challenge the queenside expansion.
+- If Black plays ...c6 and ...d5, decide whether to exchange on d5 or maintain the centre.
+- Do not assume the centre is secure: Black's ...c5 and ...e5 breaks are central to the Modern.
+@structure
+- White has a broad centre; Black's fianchetto bishop pressures the long diagonal.
+- Black often uses ...a6 and ...b5 for queenside counterplay or ...c6 and ...d5 to challenge the centre.
+- White's f-pawn can support e5, but moving it weakens the king and dark squares.
+@keysquares
+- e4 and d4: the central space White wants to maintain.
+- e5: a key advance that can restrict Black's bishop.
+- c5: a common central break square for Black.
+- b5: Black's queenside expansion square.
+@endgames
+- If the centre remains closed, White's space can restrict Black's pieces.
+- If Black succeeds with ...c5 or ...e5, the central pawn structure can become more important than the space count.
+@mistakes
+- Overextending with f4 and e5 before development.
+- Ignoring ...b5 and allowing Black easy queenside expansion.
+- Failing to challenge ...c5 before Black opens the centre.
+- Mixing Pirc and Modern move orders without noticing whether Black has played ...Nf6.
+@motifs
+- Central e5 advance against the fianchetto bishop.
+- a4 break against ...b5.
+- ...c5 and ...e5 central counter-breaks.
+@themes
+Modern_Defense | Modern Defense puzzles | Lichess puzzles from Modern Defense games
+advancedPawn | Advanced pawn | White's e5 space-gaining advance
+kingsideAttack | Kingside attack | White's kingside expansion with f4 and g4
+hangingPiece | Hanging piece | Loose pieces on the long diagonal
+@line modern-be3 | main | Modern: 1...g6 2.d4 Bg7 3.Nc3 d6 4.Be3 | positional,flexible | You build the centre and develop the bishop before choosing a kingside plan. | Pick it as your main setup against the Modern.
+e4 {You claim the centre.}
+g6
+d4 {You build the centre and support your advanced pawn.}
+Bg7
+Nc3 {You develop and reinforce control of the central squares.}
+d6 {Black supports ...e5 and opens the bishop's diagonal.}
+Be3 {You develop and prepare Qd2.}
+a6 {Black prepares ...b5.}
+Qd2 {You connect the bishops and prepare long castling.}
+b5 {Black expands on the queenside.}
+f3 {You support e4 and prepare g4.}
+Nd7 {Black develops and keeps ...c5 available.}
+g4 {You begin the kingside expansion.}
+Bb7 {Plan from here: continue with h4 and O-O-O only when the centre is stable; watch ...c5 and ...b4 counterplay.}
+@line modern-nf3 | side | Modern: 3.Nc3 d6 4.Nf3 | positional,solid | You develop naturally and keep the option of Be2 and O-O. | Choose it when you prefer a quieter game.
+e4 {You claim the centre.}
+g6
+d4 {You build the centre and support your advanced pawn.}
+Bg7
+Nc3 {You develop and reinforce control of the central squares.}
+d6
+Nf3 {You develop and support e5.}
+a6 {Black prepares ...b5.}
+Be2 {You prepare to castle.}
+b5 {Black expands on the queenside.}
+O-O {You castle and secure your king.}
+Bb7 {Black develops the bishop on the long diagonal.}
+Re1 {You support e4 and prepare e5.}
+Nd7 {Plan from here: use Bf1 and h3 or a4 to challenge ...b5; keep the centre ready for e5.}
+@line modern-f4 | side | Modern: 3.Nc3 d6 4.f4 | aggressive,space | You take more space and prepare Nf3 and Bd3, but must be ready for ...c5. | Know it if you want a direct central setup.
+e4 {You claim the centre.}
+g6
+d4 {You build the centre and support your advanced pawn.}
+Bg7
+Nc3 {You develop and reinforce control of the central squares.}
+d6
+f4 {You support e5 and claim space.}
+a6 {Black prepares ...b5.}
+Nf3 {You develop and reinforce the centre.}
+b5 {Black expands.}
+Bd3 {You develop actively and prepare O-O.}
+Bb7 {Black develops the bishop.}
+O-O {You castle and secure your king.}
+Nd7 {Plan from here: continue with Qe1 or a4 and keep e5 ready; do not allow ...c5 to break the centre with tempo.}

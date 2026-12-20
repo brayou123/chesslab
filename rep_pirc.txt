@@ -1,0 +1,85 @@
+@opening pirc | white | Pirc Defense
+@idea
+After 1.e4 d6 2.d4 Nf6 3.Nc3 g6, Black allows White to build a broad centre and plans to attack it later with ...e5 or ...c5. You choose a clear central setup: the Austrian Attack with f4, or a quieter development with Nf3 and Be2. Your space is useful only if you keep the centre defended and do not let Black break it on favourable terms.
+Source note: these are practical repertoire routes. Use the Lichess opening explorer to check exact theory beyond the final positions.
+@plans
+- Against the Austrian Attack, play f4 and Nf3, then develop Bd3 or Be2 and castle; meet ...c5 with d5 or dxc5 according to the position.
+- Against the Classical setup, develop Nf3 and Be2, castle, and prepare Re1 or Be3.
+- Against the 150 Attack, use Be3 and Qd2, then decide whether to castle long and launch g4.
+- Watch ...e5 and ...c5: Black's counterplay is aimed at the centre, not the flank.
+@structure
+- White has a broad centre with e4 and d4; Black's fianchetto bishop pressures the long diagonal.
+- The f4-pawn supports e5 but can weaken e3 and the king if advanced too early.
+- In opposite-side castling positions, both sides race with pawn storms; central breaks can matter more than flank pushes.
+@keysquares
+- e5: the central advance that gains space and restricts Black.
+- d5: a central outpost after exchanges.
+- f4: support for e5 in the Austrian Attack.
+- c5: Black's main undermining square.
+@endgames
+- White's space can be an asset in a minor-piece endgame if the central pawns remain healthy.
+- Do not trade queens automatically when Black has neutralised the centre and can target weak pawns.
+@mistakes
+- Pushing f4 and g4 before completing development.
+- Allowing ...e5 with a comfortable central break.
+- Ignoring the pressure of the fianchetto bishop on the long diagonal.
+- Launching a kingside attack while Black can open the centre with ...c5.
+@motifs
+- e5 advance to cramp Black's pieces.
+- ...c5 and ...e5 breaks against the centre.
+- Opposite-side castling and pawn storms in the 150 Attack.
+@themes
+Pirc_Defense | Pirc Defense puzzles | Lichess puzzles from Pirc Defense games
+advancedPawn | Advanced pawn | Central e5 and d5 advances
+kingsideAttack | Kingside attack | Austrian and 150 Attack pawn storms
+pin | Pin | Pressure on the c3-knight and central files
+hangingPiece | Hanging piece | Loose pieces after central breaks
+@line pirc-austrian | main | Austrian Attack: 4.f4 Bg7 5.Nf3 O-O | aggressive,space | You take space with f4 and prepare to advance e5 when the centre is ready. | Pick it if you want an ambitious answer to the Pirc.
+e4 {You claim the centre.}
+d6
+d4 {You build the centre and support your advanced pawn.}
+Nf6
+Nc3 {You develop and reinforce the central squares.}
+g6
+f4 {You support e5 and claim more central space.}
+Bg7 {Black completes the fianchetto.}
+Nf3 {You develop and defend e5 and d4.}
+O-O {Black castles.}
+Bd3 {You develop actively and prepare O-O.}
+c5 {Black attacks the centre.}
+d5 {You close the centre and gain space.}
+e6 {Black attacks the d5 chain.}
+O-O {You castle and secure your king.}
+exd5 {Plan from here: recapture with cxd5 or e5 depending on the position; develop Be3 and Qe1, and do not let Black open the centre while your king is exposed.}
+@line pirc-classical | side | Classical System: 4.Nf3 Bg7 5.Be2 O-O 6.O-O | positional,solid | You develop naturally and keep the centre flexible rather than committing to an early kingside pawn storm. | Pick it for a lower-risk positional game.
+e4 {You claim the centre.}
+d6
+d4 {You build the centre and support your advanced pawn.}
+Nf6
+Nc3 {You develop and reinforce the central squares.}
+g6
+Nf3 {You develop and support e5 and d4.}
+Bg7 {Black fianchettoes.}
+Be2 {You prepare to castle and keep the centre stable.}
+O-O {Black castles.}
+O-O {You castle and secure your king.}
+c6 {Black prepares ...e5 and keeps ...b5 available.}
+a4 {You restrain ...b5 and gain queenside space.}
+a5 {Black fixes the queenside.}
+h3 {You prevent ...Bg4 and prepare Be3.}
+Nbd7 {Plan from here: complete development with Be3, Qd2 or Re1; choose e5 only when your pieces support the break.}
+@line pirc-150 | side | 150 Attack: 4.Be3 Bg7 5.Qd2 c6 6.f3 | aggressive,complex | You prepare long castling and a kingside pawn storm, while keeping the centre supported. | Know it if you want an attacking system.
+e4 {You claim the centre.}
+d6
+d4 {You build the centre and support your advanced pawn.}
+Nf6
+Nc3 {You develop and reinforce the central squares.}
+g6
+Be3 {You develop and prepare Qd2.}
+Bg7
+Qd2 {You connect the bishops and prepare long castling.}
+c6 {Black prepares ...b5 and controls d5.}
+f3 {You support e4 and prepare g4.}
+b5 {Black starts queenside play.}
+Nge2 {You develop without blocking the f-pawn.}
+Nbd7 {Plan from here: castle long when safe, then use g4 and h4; monitor Black's ...b4 and central ...e5 break.}

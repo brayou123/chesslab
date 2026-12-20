@@ -1,0 +1,162 @@
+@opening english | black | English Opening (Black)
+@idea
+Against 1.c4 you choose a flexible central response. The two principal systems are 1...e5, taking a reversed-Sicilian approach, and 1...c5, meeting the English symmetrically. Against quieter move orders you can also build a ...Nf6, ...e6 and ...d5 centre, often transposing to Queen's Gambit or Indian structures. Your first task is to identify whether White is aiming for a reversed Sicilian, a symmetrical English, or a transposition to 1.d4.
+Source note: the lines below are practical repertoire routes and are written to the project's existing move/comment format. Check the exact move order in the Lichess opening explorer before extending beyond the final position.
+@plans
+- Against 1...e5, develop ...Nf6 and ...Nc6, then choose ...Bb4, ...d5 or ...Bc5 according to White's setup.
+- Against 1...c5, develop ...Nc6 and ...g6/...Bg7 or ...Nf6 and ...e6; do not rush ...d5 if it gives White a favourable exchange.
+- Against 1.Nf3 and 2.g3, use ...d5 and ...Nf6 with ...e6/...Be7; against 2.Nc3 and 3.e4, consider a King's Indian structure with ...g6 and ...Bg7.
+- In the symmetrical English, watch the d4-square and the central break ...d5; in reversed-Sicilian positions, do not let White build e4 and f4 without a challenge.
+@structure
+- Reversed Sicilian: White has an extra tempo compared with a normal Sicilian, so Black must challenge the centre promptly with ...d5 or use piece pressure.
+- Symmetrical English: both sides contest d4 and d5; the c-pawns can define a closed or open centre.
+- ...e6 and ...d5 setups can transpose to Queen's Gambit Declined structures; ...g6 and ...d6 can transpose to King's Indian structures.
+@keysquares
+- d4: the key central break square in both the symmetrical and reversed-Sicilian systems.
+- d5: the outpost and central break square; control it before committing to ...d5.
+- e4: White's main central expansion in the reversed Sicilian.
+- c5/c4: the central and queenside tension created by the English c-pawns.
+@endgames
+- Symmetrical structures can lead to equal but manoeuvring endgames; the better-placed minor pieces often decide.
+- In reversed-Sicilian structures, avoid exchanging into an endgame where White's extra tempo gives a lasting space advantage.
+- If the centre becomes fixed, use the queenside majority or the ...b5 break rather than making purposeless pawn moves.
+@mistakes
+- Playing ...d5 automatically without checking whether cxd5 gives White a useful open file or central target.
+- Allowing e4-e5 with a space advantage while your pieces remain undeveloped.
+- Treating 1.c4 as a harmless flank opening and failing to contest d4.
+- Mixing King's Indian and Queen's Gambit move orders without checking whether White has already played e4.
+@motifs
+- ...Bb4 pins on Nc3 in reversed-Sicilian and Four Knights structures.
+- ...d5 central breaks, often supported by ...Re8 or ...Qc7.
+- ...b5 queenside expansion in closed English structures.
+- Knight outposts on d4 and d5 after central exchanges.
+@themes
+English_Opening | English Opening puzzles | Lichess puzzles from English Opening games
+pin | Pin | ...Bb4 pins on Nc3 in reversed-Sicilian positions
+fork | Fork | Knight forks on d4, d5 and e4
+advancedPawn | Advanced pawn | Central e4-e5 and d4-d5 breaks
+hangingPiece | Hanging piece | Loose pieces after central exchanges
+@line en-sym-g6 | main | Symmetrical English: 1...c5 2.Nf3 Nc6 3.Nc3 g6 | positional,solid | You meet the English symmetrically and fianchetto the bishop, keeping control of d4 and the long diagonal. | Pick it as your main answer to 1.c4 if you prefer a flexible symmetrical structure.
+c4 {White controls d5 and prepares a queenside fianchetto or a central expansion.}
+c5 {You contest d4 and establish a symmetrical central structure.}
+Nf3 {White develops and prepares d4.}
+Nc6 {You develop and increase control of d4.}
+Nc3 {White supports d5 and prepares g3.}
+g6 {You prepare ...Bg7 and keep the centre flexible.}
+g3
+Bg7 {You fianchetto and pressure the long diagonal.}
+Bg2
+e6 {You prepare ...Nge7 or ...Nf6 and keep ...d5 available.}
+O-O
+Nge7 {You develop without blocking the f-pawn and prepare ...O-O.}
+d3
+O-O {Plan from here: complete development with d6 or ...d5 when it is sound; contest the centre before White gets a free e4 expansion.}
+@line en-sym-e6 | side | Symmetrical English: ...e6 and ...d5 setup | positional,solid | You build a classical central structure and are ready to transpose to a Queen's Gambit-type position. | Know it as your solid alternative when White develops Nf3 and Nc3.
+c4
+c5 {You contest d4 and establish a symmetrical central structure.}
+Nf3
+Nc6 {You develop and increase control of d4.}
+Nc3
+e6 {You prepare ...d5 and keep the dark-squared bishop's diagonal open.}
+g3
+d5 {You challenge the centre before White plays d4 on favourable terms.}
+cxd5
+exd5 {You recapture with the e-pawn and open the e-file.}
+d4
+Nf6 {You develop and contest e4.}
+Bg2
+Be7 {You prepare to castle and keep the structure solid.}
+O-O
+O-O {Plan from here: develop ...Be6 or ...Re8 and use the central tension; if White exchanges on c5 or d5, recapture with the piece that gives the best activity.}
+@line en-reversed-fourknights | main | Reversed Sicilian: Four Knights with 4.g3 | positional,solid | You develop both knights and use ...Bb4 to pressure the centre and the c3-knight. | Pick it as your main answer to 1.c4 e5 when White chooses the Four Knights setup.
+c4
+e5 {You occupy the centre in a reversed-Sicilian structure.}
+Nc3
+Nf6 {You develop and contest e4.}
+Nf3
+Nc6 {You complete the knight development and contest d4.}
+g3
+Bb4 {You pin the c3-knight and increase pressure on the centre.}
+Bg2
+O-O {You castle and keep the central tension.}
+O-O
+e4 {You gain space and ask the f3-knight to decide.}
+Ng5
+Bxc3 {You exchange the knight that supports e4 and damage White's queenside structure.}
+bxc3
+Re8 {Plan from here: support the e-pawn and prepare ...h6 or ...d5; White has the bishop pair, so keep the centre active and do not drift.}
+@line en-reversed-d5 | side | Reversed Sicilian: 3...d5 central break | positional,active | You challenge the centre immediately instead of allowing White to establish a comfortable setup. | Know it when White plays an early g3 and delays Nf3.
+c4
+e5 {You occupy the centre in a reversed-Sicilian structure.}
+Nc3
+Nf6 {You develop and contest e4.}
+g3
+d5 {You strike in the centre before White completes development.}
+cxd5
+Nxd5 {You recapture with the knight and centralise it.}
+Bg2
+Nb6 {You preserve the knight and prepare ...Nc6.}
+Nf3
+Nc6 {You develop and increase pressure on d4 and e5.}
+O-O
+Be7 {You prepare to castle and keep the position flexible.}
+d3
+O-O {Plan from here: use ...Be6, ...Re8 and ...f5 only when the centre permits; your active pieces compensate for White's fianchetto.}
+@line en-keres | side | Keres Variation: 1...e5 2.Nc3 Bb4 | positional,active | You pin the c3-knight at once and make White solve the central tension. | Know it as an independent option against 2.Nc3.
+c4
+e5 {You occupy the centre in a reversed-Sicilian structure.}
+Nc3
+Bb4 {You pin the knight and contest e4.}
+Nd5 {White attacks the bishop and gains space.}
+Bc5 {You retreat to an active diagonal and keep pressure on f2.}
+e3
+Nf6 {You develop and attack e4.}
+a3
+Be7 {You preserve the bishop and prepare ...O-O.}
+Nf3
+O-O {Plan from here: continue with ...d6 and ...Re8, then challenge the centre with ...c6 or ...d5 when prepared.}
+@line en-qgd | side | English to Queen's Gambit structure: ...Nf6, ...e6 and ...d5 | positional,solid | You answer White's flank opening with a central setup that can transpose to the Queen's Gambit Declined. | Pick it when White plays Nf3 and Nc3 without committing to e4.
+c4
+Nf6 {You develop the knight and keep central options open.}
+Nc3
+e6 {You prepare ...d5 and control d5.}
+Nf3
+d5 {You claim the centre.}
+d4
+Be7 {You develop and prepare to castle.}
+Bg5
+O-O {You castle before resolving the central tension.}
+e3
+h6 {You ask the bishop to decide.}
+Bh4
+b6 {You prepare ...Bb7 and solve the light-squared bishop.}
+Bd3
+Bb7 {Plan from here: complete development with ...Nbd7 and ...c5 or ...c6; you have reached a sound QGD-type structure.}
+@line en-kid | side | English to King's Indian structure: ...Nf6, ...g6 and ...d6 | positional,dynamic | You fianchetto and allow White to choose between a central setup and a quieter English structure. | Pick it when White plays Nc3 and e4.
+c4
+Nf6 {You develop the knight and keep central options open.}
+Nc3
+g6 {You prepare ...Bg7 and a King's Indian structure.}
+e4
+d6 {You support e5 and prepare ...O-O.}
+d4
+Bg7 {You complete the fianchetto.}
+Nf3
+O-O {You castle.}
+Be2
+e5 {You challenge the centre.}
+O-O
+Nc6 {Plan from here: pressure d4 with ...Bg4 or ...exd4 and use the standard King's Indian breaks ...f5 or ...c6 according to White's setup.}
+@line en-sym-nf6 | side | Symmetrical English: ...Nf6 and ...e6 | positional,solid | You develop naturally and keep a central ...d5 break available. | Know it against 1.c4 c5 2.Nf3 when White delays Nc3.
+c4
+c5 {You contest d4 and establish a symmetrical central structure.}
+Nf3
+Nf6 {You develop and control e4.}
+g3
+e6 {You prepare ...d5 and keep the bishop's diagonal open.}
+Bg2
+d5 {You challenge the centre.}
+O-O
+Be7 {You develop and prepare to castle.}
+d4
+O-O {Plan from here: after cxd5 exd5, play ...Nc6 and ...Be6; if White keeps the tension, develop with ...Nc6 and ...Re8 before opening the centre.}

@@ -1,0 +1,17 @@
+
+# Private data
+data/
+*.pgn
+*.db
+*.sqlite
+*.sqlite3
+.env
+.env.*
+*.pem
+*.key
+id_rsa
+id_ed25519
+__pycache__/
+*.pyc
+.venv/
+venv/

@@ -1,0 +1,86 @@
+@opening alapin | white | Sicilian Alapin
+@idea
+After 1.e4 c5 you play 2.c3 and avoid all the heavy Open Sicilian theory. The plan is simple and strategic: build the pawn centre with d4, support it with Nf3, Bd3 or Be2 and O-O, and meet Black's counter-play with a firm centre. You trade the c3 pawn for Black's c-pawn so that you keep a central pawn majority (d4 + e4) while Black has given up the c-pawn. Black's second move decides the character: 2...Nf6 hits e4 at once, 2...d5 plays for immediate equality, 2...d6 and 2...Nc6 are quieter, and 2...e6 heads for a French-type structure.
+Source note: moves are machine-checked for legality; main/side labels and explanations come from my chess knowledge. Each line stops where my confidence ends, so continue those lines in the Lichess opening explorer.
+@plans
+- Take the centre with d4 and keep it: after ...cxd4 recapture with the c-pawn (cxd4) so you have pawns on d4 and e4.
+- Develop simply: Nf3, Bd3 or Be2, O-O, Nbd2 or Na3-c2, Re1. No need to rush; your structure is sound.
+- Against 2...Nf6 push 3.e5 and gain space with tempo; against ...d5 take on d5 and aim at an isolated d-pawn structure with active pieces.
+- Use the c3 square for the knight only when the queen has left d5; Na3-c2 is a standard route to support d4.
+@structure
+- Central pawns d4 + e4 against Black's solid set-up: your space is the main asset; Black fights with ...d5 or ...e5 breaks.
+- After ...d5 and exd5 Qxd5 you often get an isolated queen pawn on d4 (after ...cxd4 cxd4): active pieces are worth more than the weakness while queens are on.
+- With 3.e5 Nd5 the e5 pawn cramps Black but can become a target; support it with d4 and Nf3.
+@keysquares
+- d4 and e5: your central pawns; losing control of d4 means Black gets ...d5 for free.
+- d5: Black's equalising break; control it with exd5 and pieces.
+- c4: after Bc4 Nb6 the bishop is kicked; plan the retreat (Bd3 or Bb5).
+- g4: the pin ...Bg4 against your Nf3 is a recurring idea; answer with Be2 or h3.
+@endgames
+- With a central majority and healthy structure, trades usually favour you slightly; avoid trading into an IQP endgame without piece activity.
+- If the e5 pawn is exchanged you reach open positions where the better-developed side wins; castle early.
+@mistakes
+- Playing d4 without Nf3 and c3 support, so ...cxd4 and ...Qa5+ tricks win time.
+- Leaving the Bc4 hanging to ...Nb6 with no retreat plan.
+- Allowing ...Bg4 and ...Bxf3 to wreck your kingside pawns when the pin is not answered.
+- Taking on d5 with the wrong piece, which lets Black gain time against your queen.
+@motifs
+- Pin on the Nf3 with ...Bg4 and the pin against the Nc6 with Bb5 in the 2...Nf6 line.
+- Pawn fork e5 attacking Nd5/Nf6 to gain time.
+- Qa5+ checks that pick up the c3 pawn when d4 is loose.
+- The IQP strike d4-d5 when pieces are aimed at the black king.
+@themes
+Sicilian_Defense | Sicilian Defense puzzles | Lichess puzzles from Sicilian games (opening-specific set; Alapin appears inside it)
+pin | Pin | Bg4 and Bb5 pins decide many Alapin positions
+advancedPawn | Advanced pawn | The e5 and d5 pawn pushes
+fork | Fork | Knight forks after d4 or e5 breaks
+hangingPiece | Hanging piece | Loose pieces after ...Qxd5 and bishop pins
+kingsideAttack | Kingside attack | Plans after castling short with Re1
+@line alapin-nf6-main | main | Alapin vs 2...Nf6: 3.e5 Nd5 4.d4 cxd4 | positional,solid | Gain space with e5, then build the d4 centre and bring the bishop to b5 pinning the knight. | Pick it as your main answer to 2...Nf6.
+1.e4 {You claim the centre and open lines for the bishop and queen.} c5 {The Sicilian: Black fights for d4 with a flank pawn.}
+2.c3 [key] {The Alapin. You prepare d4 so that after ...cxd4 cxd4 you have a full pawn centre, and you avoid all Open Sicilian theory.}
+Nf6 {Black attacks e4 at once.}
+3.e5 [key] {The pawn attacks the knight and takes space; Black's knight must move.} Nd5 {The knight centralises where it eyes c3 and e3.}
+4.d4 [key] {You strike the centre at once: now ...cxd4 cxd4 would give you the ideal centre.}
+cxd4 {Black takes. 4...d6 and 4...e6 are the other tries (see below).}
+5.Nf3 {Develops, defends d4 and protects the e5 pawn.}
+Nc6 {Black attacks d4 a second time and develops.}
+6.cxd4 {You recapture with the pawn: the d4-e5 chain cramps Black.} d6 {Black attacks the e5 pawn.}
+7.Bc4 [key] {Develops with tempo: the bishop attacks the knight on d5 and supports the centre.} Nb6 {Black attacks the bishop.}
+8.Bb5 [key] {The bishop jumps to b5, pinning the Nc6 against the king because the d7 square is empty, and keeps the bishop away from the knight. Plan from here: you challenge Black's centre with exd6 or Nc3; keep the pin and complete development with O-O. The position is rich in theory after 8...dxe5 9.Nxe5, so check the explorer.}
+@line alapin-nf6-e6 | side | Alapin vs 2...Nf6: 4...e6 | positional,solid | Black supports the d5 knight with ...e6 and invites a slower manoeuvring game. | Know it: the other common reply after 3.e5 Nd5 4.d4.
+1.e4 c5 2.c3 Nf6 3.e5 Nd5 4.d4
+e6 {Black prepares ...Nc6 and ...d6 and keeps the structure solid.}
+5.Nf3 {Develops and defends d4 and e5.} Nc6 6.Bc4 {The bishop attacks the Nd5 and eyes e6.} Nb6 {Black kicks the bishop.}
+7.Bd3 {The bishop retreats to a good diagonal and supports e4 and e5 plans. Plan from here: O-O, Qe2 or Nbd2, and meet ...cxd4 with cxd4 keeping a strong centre.}
+@line alapin-nf6-d6 | deviation | Alapin vs 2...Nf6: 4...d6 | tactical,complex | Black immediately attacks the e5 pawn with ...d6. You keep the pawn chain or exchange and head for an open game. | Know it: a sharp alternative that tests your preparation.
+1.e4 c5 2.c3 Nf6 3.e5 Nd5 4.d4
+d6 {Black attacks e5 at once: you decide how to keep the centre.}
+5.Nf3 {Develops, defends e5 and d4, and prepares Bc4.} Bg4 {Black pins the knight and attacks it: this move order is typical.}
+6.Be2 {The solid answer: you unpin by developing and prepare O-O. Plan from here: castle, play exd6 or Na3 to reinforce, and keep your centre; Black has pressure against d4 but your structure is sound.}
+@line alapin-d5 | main | Alapin vs 2...d5: 3.exd5 Qxd5 4.d4 Nf6 | positional | Black reaches the centre at once; you take on d5 and aim for a healthy structure with active pieces. | Pick it as your main answer to 2...d5.
+1.e4 c5 2.c3 d5 {Black attacks e4 at once and reaches the centre.}
+3.exd5 [key] {You open the position; after ...Qxd5 the Black queen will be exposed to tempo moves such as Nf3 and c4.}
+Qxd5 4.d4 [key] {You hit the centre and gain a tempo on the queen if Black takes.}
+Nf6 {Black develops and eyes the d4 pawn.}
+5.Nf3 {Develops and defends d4.} e6 {Black supports d5-square and opens the bishop.}
+6.Be2 {Plan from here: O-O, c4 (hitting the queen) and Nc3; after ...cxd4 cxd4 you have the typical IQP position where activity matters more than structure. The Bg4 pin should be met by Be2/h3 as usual.}
+@line alapin-d5-nf6 | side | Alapin vs 2...d5: 3...Nf6 | positional | Black recaptures with the knight instead of the queen. You develop and use your space. | Know it: the other main recapture after 3.exd5.
+1.e4 c5 2.c3 d5 3.exd5
+Nf6 {Black develops first and keeps the queen safe.}
+4.d4 {You hit the centre at once and open lines.} Nxd5 5.Nf3 {Plan from here: develop with Bd3 and O-O; Black's knight on d5 is active but you have a healthy structure and central space.}
+@line alapin-d6 | side | Alapin vs 2...d6: 3.d4 cxd4 4.cxd4 | positional,easy | Black plays a solid ...d6; you break with d4 and recapture to get your central pawn pair. | Pick it as a simple, principled approach.
+1.e4 c5 2.c3 d6 {Black plays a solid reply and delays ...Nf6.}
+3.d4 {You strike the centre immediately.} cxd4 4.cxd4 {You recapture with the pawn: now e4 + d4 give you the centre.} Nf6 {Black attacks e4.}
+5.Nc3 {Defends e4 with development.} Nc6 6.Nf3 {Develops and defends d4.} Bg4 {Black pins the knight.}
+7.Be2 {You unpin by developing and prepare castling.} e6 8.O-O {Plan from here: you are ready for Be3, Qd2 or Re1 and the e4-e5 or d5 breaks; your centre is healthy and Black's pieces are somewhat passive.}
+@line alapin-nc6 | side | Alapin vs 2...Nc6: 3.d4 d5 4.exd5 Qxd5 | positional | Black develops the knight first and then equalises with ...d5. You head for a healthy structure with active pieces. | Know it: a common practical answer for Black.
+1.e4 c5 2.c3 Nc6 {Black develops and prepares ...d5.}
+3.d4 {You strike the centre at once.} d5 {Black counters in the centre.}
+4.exd5 {You take, opening the position.} Qxd5 5.Nf3 {Develops and defends d4.} Bg4 {Black pins the knight.}
+6.Be2 {You unpin by developing and prepare castling.} e6 7.O-O {Plan from here: c4 gains time on the queen, Nc3 and Be3 follow; against ...cxd4 recapture with cxd4 and play for activity.}
+@line alapin-e6 | main | Alapin vs 2...e6: 3.d4 d5 4.e5 (French-type structure) | positional,solid | You reach a French Advance structure with the extra move c3 in, which is slightly favourable for you. | Pick it if you like pawn-chain strategy.
+1.e4 c5 2.c3 e6 {Black prepares ...d5 with a solid structure.}
+3.d4 {You strike the centre at once.} d5 {Black strikes back with ...d5.}
+4.e5 {You advance and gain space: you reach a French-type structure with the useful extra move c3 for you.} Nc6 {Black pressures d4.}
+5.Nf3 {Plan from here: develop with Be2/Bd3 and O-O, support d4, and keep the chain; later play for f4 or a queenside break. Transposes to ideas from the French Advance course.}

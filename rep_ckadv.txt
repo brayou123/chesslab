@@ -1,0 +1,74 @@
+@opening ckadv | white | Caro-Kann Advance
+@idea
+After 1.e4 c6 2.d4 d5 you play 3.e5 and gain space, cramping Black's pieces just as in the French Advance, but here Black's light-squared bishop can still come out with 3...Bf5. The aim is a solid pawn chain d4-e5, a space advantage and a calm development. Black's main counter is to attack your chain with ...c5 and to play ...e6, ...Ne7 and ...Nd7; you answer with c3 or Nf3, Be2/Be3 and O-O, or in the Tal Variation by playing h4 to harass the bishop at once.
+Source note: moves are machine-checked for legality. The names and first moves of the Short Variation (4.Nf3 e6 5.Be2 c5 6.Be3) and the Tal Variation (4.h4 h5 5.c4 e6 6.Nc3) were checked against published opening sources; the explanations come from my chess knowledge. Lines stop where my confidence ends, so continue them in the Lichess opening explorer.
+@plans
+- Short Variation: develop with Nf3, Be2, Be3 and O-O; meet ...c5 with Be3 or c3 and keep the d4-e5 chain safe.
+- Tal Variation: h4 (and later h5, g4) to harass Black's bishop, c4 and Nc3 to support the centre, with an eventual e5-e6 break or a rook lift.
+- Against 3...c5 take on c5 with 4.dxc5 and then try to hold the extra pawn or give it back at the right moment while developing.
+- Against 3...e6 play Nf3 and c3 to reach a French-style Advance structure in which Black has already spent time on ...c6.
+@structure
+- Chain d4-e5: your space advantage; Black has no space but a solid structure and a free development for the queen's side pieces.
+- Black's ...c5 break: either you keep the chain with c3 (and defend d4 enough) or you take on c5 and accept an open game.
+- In the Tal Variation your h-pawn push creates targets on the kingside: be ready for ...h5 and long castling ideas for both sides.
+@keysquares
+- d4: the base of the chain, attacked by ...c5 and ...Nc6, and by ...Qb6 ideas.
+- f5/g4: Black's bishop wants f5 and g4; h4 and g4 take away those squares.
+- c4/c5: the queenside break squares that decide whether you can keep the chain.
+- e5/e6: your advanced pawn and the e6 break when Black's king is weak.
+@endgames
+- The space advantage often leads to comfortable endgames for you; Black's counter is the c-file and the queenside pawn majority.
+- If you take on c5 and win a pawn, trade pieces and keep the pawn only if your pieces are developed.
+@mistakes
+- Playing h4 without a clear plan if Black answers ...h5 and the pawn becomes a target.
+- Letting ...c5 and ...Qb6 break d4 with tempo while you are undeveloped.
+- Developing the bishop to d3 too early where it can be hit by ...Nb4 or ...Bxd3.
+- Forgetting that Black can sometimes trade the light-squared bishop and leave you with a pure space advantage but no attack.
+@motifs
+- Pawn lever h4-h5 and g4 to trap or harass the Bf5.
+- The e5-e6 break to open lines against the king.
+- Pins on the Nc6 and discoveries along the f-file after the bishop is traded.
+- Nf3-g5 jumps against h7 and f7 squares.
+@themes
+Caro-Kann_Defense | Caro-Kann Defense puzzles | Lichess puzzles from Caro-Kann games (opening-specific set)
+advancedPawn | Advanced pawn | The e5 pawn and its break to e6
+kingsideAttack | Kingside attack | h4-h5-g4 attacks in the Tal Variation
+pin | Pin | Pins against the king in the centre
+fork | Fork | Knight forks after ...Qb6 and ...Nxd4 tricks
+sacrifice | Sacrifice | Piece sacrifices for the attack on the king
+@line ck-short | main | Short Variation: 3...Bf5 4.Nf3 e6 5.Be2 c5 6.Be3 | positional,solid,easy | The popular solid system named after Nigel Short: you develop quickly and keep the chain with Be3. | Pick it as your main line against 3...Bf5.
+1.e4 {You claim the centre.} c6 {The Caro-Kann: Black prepares ...d5 with a solid structure.}
+2.d4 {You take the full centre.} d5 {Black challenges it at once.}
+3.e5 [key] {The Advance: you gain space and fix the d4-e5 chain.}
+Bf5 [key] {Black's main reply: he gets the bishop out before ...e6 locks it in.}
+4.Nf3 [key] {Develops and defends d4 and e5.}
+e6 {Black supports d5 and prepares ...c5.}
+5.Be2 [key] {The Short Variation: the bishop develops and prepares castling, keeping all options open.}
+c5 {Black attacks the base of your chain.}
+6.Be3 [key] {Defends d4 and prepares O-O and c3; you keep the chain and the centre. Plan from here: castle, play c3 or dxc5 at a good moment and develop Nbd2/Nc3. The position is slightly pleasant for you; continue in the explorer for the main sub-lines.}
+@line ck-short-oo | side | Short Variation with 6.O-O Nc6 7.Be3 | positional,solid | You castle first and then bring the bishop to e3, keeping a flexible set-up. | Know it: a model line with the same ideas.
+1.e4 c6 2.d4 d5 3.e5 Bf5 4.Nf3 e6 5.Be2 c5
+6.O-O {You castle first: the king is safe before the centre opens.} Nc6 {Black adds a second attacker on d4.}
+7.Be3 {The bishop defends d4 and completes your development. Plan from here: c3 or dxc5, then Nbd2 and Re1 or c4 depending on Black's set-up.}
+@line ck-tal | main | Tal Variation: 4.h4 h5 5.c4 e6 6.Nc3 | tactical,aggressive | You attack the bishop with h4 and build a centre with c4 and Nc3; sharp play with chances on both wings. | Pick it if you want an aggressive alternative to the Short Variation.
+1.e4 c6 2.d4 d5 3.e5 Bf5
+4.h4 [key] {The Tal Variation: you threaten h5 and g4 to harass the bishop and gain space immediately.}
+h5 {Black's most accurate reply: he stops h5 and keeps the bishop safe.}
+5.c4 [key] {You hit the centre and support d4 while Black's bishop and knight are stuck.}
+e6 {Black solidifies the centre.}
+6.Nc3 {You develop and add pressure to d5. Plan from here: Nf3, Be3 and Qd2, with possible long castling; look for e5-e6 or Nf3-g5 breaks, while Black plays ...Ne7, ...Nd7 and ...c5 or ...f6.}
+@line ck-tal-h6 | deviation | Tal Variation: 4...h6 5.g4 | aggressive,tactical | Black tries ...h6 but allows the pawn storm g4 with tempo on the bishop. | Know it: a sharp deviation that favours you if you are prepared.
+1.e4 c6 2.d4 d5 3.e5 Bf5 4.h4
+h6 {Black stops h5 but weakens g6 and the bishop is exposed.}
+5.g4 {You gain a tempo on the bishop and take space on the kingside.} Bd7 {The bishop retreats.}
+6.h5 {The pawn fixes the kingside and prevents ...g5-type ideas. Plan from here: you hold a large space advantage; support the chain with c4 or c3, develop with Be3 and Qd2 and watch for ...c5 and ...Qb6 counterplay.}
+@line ck-c5 | side | Caro-Kann Advance: 3...c5 4.dxc5 | positional | Black avoids the main line with ...c5 at once. You take on c5 and aim to keep an extra pawn or return it with a good position. | Know it: an important alternative to 3...Bf5.
+1.e4 c6 2.d4 d5 3.e5
+c5 {Black hits the centre before developing the bishop.}
+4.dxc5 {You take the pawn: Black has good chances to regain it, so develop with a plan.} Nc6 {Black attacks the e5 pawn and prepares ...Bxc5 and ...e6.}
+5.Nf3 {Develops and defends e5. Plan from here: keep your pieces coordinated and return the pawn only when it gives you a clear advantage; Be3, Bb5 and c3 are useful moves, and you should avoid allowing ...Bg4 and ...e6 with free development.}
+@line ck-e6 | side | Caro-Kann Advance: 3...e6 4.Nf3 c5 5.c3 | positional,solid | Black locks the bishop in with ...e6; you reach a French-type Advance structure in which Black has spent time on ...c6. | Know it: a rare but sensible reply.
+1.e4 c6 2.d4 d5 3.e5
+e6 {Black locks the light bishop in and plans ...c5.}
+4.Nf3 {Develops and prepares c3 and Be2.} c5 {Black attacks d4.}
+5.c3 {You support d4 and keep the chain. Plan from here: develop with Be2 and O-O, answer ...Nc6 with Be2 or a3, and use the space advantage; the structure is that of the French Advance, so see that course for ideas.}

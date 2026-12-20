@@ -1,0 +1,86 @@
+@opening alekhine | white | Alekhine Defense
+@idea
+After 1.e4 Nf6 you use the principled 2.e5 to gain space and make Black move the knight again. Your centre is the main asset, but it can become a target: Black attacks it with ...d6 and sometimes ...c5. Develop with d4, Nf3 and Be2 or c4 according to the variation; do not push every central pawn without support.
+Source note: practical main routes are provided below. Use the Lichess opening explorer to continue exact theory beyond the final positions.
+@plans
+- Against 2...Nd5, play d4 and Nf3; meet ...Bg4 with Be2 and complete development before opening the centre.
+- In the Classical setup, support the centre with c4 only when it does not leave d4 weak.
+- Against the Four Pawns Attack, develop quickly and attack the centre with ...d6 and ...c5; avoid trying to hold every square passively.
+- If Black exchanges on d6, recapture with the c-pawn when it opens the c-file and gives you active development.
+@structure
+- White gains space with e5 and d4; Black tries to undermine the centre with ...d6 and ...c5.
+- The d4-pawn is often the base of the chain; if it falls, White's space advantage can disappear.
+- The c4 advance can gain more space but may create targets on d4 and b2.
+@keysquares
+- d4: the base of White's centre.
+- e5: the advanced pawn that restricts Black's pieces.
+- c5: Black's key break square and a common outpost for the knight.
+- f4: a possible support square for the e5-pawn, but only when the king remains safe.
+@endgames
+- A space advantage can remain useful in simplified positions if the d4 and e5 pawns are secure.
+- Avoid exchanging all minor pieces when Black can attack the fixed central pawns.
+@mistakes
+- Advancing c4 automatically and allowing ...Nb6 followed by ...c5 against d4.
+- Ignoring ...d6 and letting Black open the centre while you are undeveloped.
+- Playing f4 too early and weakening the king.
+- Treating the space advantage as permanent without defending its base.
+@motifs
+- Central pawn tension around d4 and e5.
+- ...c5 undermining the d4-pawn.
+- Piece pressure on d4 after ...Nc6 and ...Bg4.
+@themes
+Alekhine_Defense | Alekhine Defense puzzles | Lichess puzzles from Alekhine Defense games
+advancedPawn | Advanced pawn | White's e5 space-gaining pawn
+fork | Fork | Knight forks around d4 and e5
+hangingPiece | Hanging piece | Loose pieces after central exchanges
+@line al-main | main | Alekhine Classical: 2...Nd5 3.d4 d6 4.Nf3 Bg4 | positional,solid | You build a strong centre and develop before deciding whether to play c4. | Pick it as your main answer to 1...Nf6.
+e4 {You claim the centre.}
+Nf6 {Black attacks e4 and invites you to advance.}
+e5 [key] {You advance and gain space, forcing the knight to retreat.}
+Nd5 {The knight retreats to an active central square.}
+d4 [key] {You build the centre and support the advanced e5-pawn.}
+d6 {Black attacks the base of your pawn chain.}
+Nf3 {You develop and reinforce d4 and e5.}
+Bg4 {Black pins the knight and increases pressure on d4.}
+Be2 {You break the pin and prepare castling.}
+e6 {Black supports d5 and prepares ...Be7.}
+O-O {You castle and secure your king.}
+Be7 {Black develops and prepares to castle.}
+c4 {You gain space and ask the knight to move.}
+Nb6 {The knight retreats.}
+exd6 {You capture on d6 and open the e-file.}
+cxd6 {Plan from here: you have space and can develop with Nc3, Be3 and Re1; keep d4 protected and watch for Black's ...d5 or ...c5 break.}
+@line al-fourpawns | side | Alekhine Four Pawns Attack: 4.c4 Nb6 5.f4 | aggressive,tactical | You take maximum space and must use it to develop quickly and attack before Black undermines the centre. | Know it as the sharp alternative to the Classical setup.
+e4 {You claim the centre.}
+Nf6
+e5 {You advance and gain space, forcing the knight to retreat.}
+Nd5
+d4 {You build the centre and support the advanced e5-pawn.}
+d6
+c4 {You gain space and drive the knight away.}
+Nb6
+f4 {You support e5 and prepare Nf3 and Bd3.}
+dxe5 {Black strikes at the centre immediately.}
+fxe5 {You recapture and keep a strong pawn centre.}
+Nc6 {Black attacks d4 and develops.}
+Be3 {You defend d4 and develop.}
+Bf5 {Black develops the bishop outside the pawn chain.}
+Nc3 {You develop and reinforce the central squares.}
+e6 {Plan from here: develop Nf3 and Be2, castle, and use the space advantage; Black will seek ...f6 or ...c5, so keep the centre coordinated.}
+@line al-exchange | side | Alekhine Exchange: 4.c4 Nb6 5.exd6 | positional | You simplify the centre and aim for a small space advantage with a clear development plan. | Know it if you prefer a quieter structure.
+e4 {You claim the centre.}
+Nf6
+e5 {You advance and gain space, forcing the knight to retreat.}
+Nd5
+d4 {You build the centre and support the advanced e5-pawn.}
+d6
+c4 {You gain space and drive the knight away.}
+Nb6
+exd6 {You exchange the advanced pawn before Black can undermine it.}
+cxd6 {Black recaptures and opens the c-file.}
+Nc3 {You develop and support d5.}
+g6 {Black prepares ...Bg7.}
+Nf3 {You develop and support the centre.}
+Bg7 {Black completes the fianchetto.}
+Be2 {You develop the bishop and prepare to castle.}
+O-O {Plan from here: castle, develop Be3 and O-O, and use the space on the kingside; Black's central breaks ...d5 and ...e5 are the main things to watch.}

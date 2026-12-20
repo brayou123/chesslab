@@ -1,0 +1,107 @@
+@opening caro | black | Caro-Kann
+@idea
+You answer 1.e4 with 1...c6 and follow with ...d5: a solid, resilient defence where you challenge the centre without weakening your structure and, unlike in the French, your light-squared bishop gets out before you play ...e6. The price is that White gets some space; the reward is a healthy position with few weaknesses and a clear plan: ...Bf5 (or ...Bg4), ...e6, ...Nd7/...Ngf6 and later ...c5. Your play is based on understanding pawn structure rather than memorising long forcing lines. You must know White's sharp attempts (Fantasy, Two Knights, Panov, Advance with h4) and a few classic traps.
+Source note: moves are machine-checked for legality. The main-line move orders (Classical 4.Nxe4 Bf5 5.Ng3 Bg6 6.h4 h6 7.Nf3 Nd7 8.h5 Bh7 9.Bd3 Bxd3 10.Qxd3; Short Variation; Exchange 4.Bd3 Nc6 5.c3 Nf6 6.Bf4 Bg4 7.Qb3; Panov 4.c4 Nf6 5.Nc3 e6 6.Nf3; Two Knights; Fantasy) were checked against a published source; the explanations are my own. Lines stop where my confidence ends, so continue them in the Lichess opening explorer.
+@plans
+- Classical: trade your bishop for White's with ...Bg6 and ...Bxd3, develop ...Nd7, ...Ngf6, ...e6 and ...Be7, castle short and play ...c5 at the right moment.
+- Advance: take space on the queenside with ...c5, develop ...Bf5, ...e6, ...Ne7 and ...Nbc6, and hit d4 until White gives way.
+- Exchange: play ...Nc6, ...Nf6, ...Bg4 and ...e6; trade pieces and equalise with accurate piece play.
+- Panov: accept an IQP position (...Nc6, ...Nf6, ...e6, ...Be7) and aim to blockade d5 and trade pieces.
+- Against sharp tries (Fantasy 3.f3, Two Knights 2.Nc3 d5 3.Nf3) play the principled antidotes shown in the lines.
+@structure
+- Classical: you have a healthy pawn structure and a light-squared bishop outside the chain; White has a small space edge but few targets.
+- Advance: the pawn chain d4-e5 against yours c6-d5-e6; you attack the base with ...c5 while the light bishop stays outside.
+- Exchange and Panov: symmetrical or IQP structures; piece activity and the d5 blockade decide the game.
+@keysquares
+- d5: your central pawn; it must be protected and you should challenge d4 with ...c5 when you can.
+- e4/f5: the diagonal for the Bf5 and the square it wants to leave via g6 or e4 in the Classical.
+- c5 and e6: your thematic structure moves and bishop-protecting pawns.
+- b6/c7 and d6: the queen squares in the Advance and Exchange to defend and attack.
+@endgames
+- With the healthy structure you reach safe endgames; avoid giving up the bishop pair without a reason and keep an eye on the c-file after ...c5 breaks.
+- In IQP structures (Panov) trading pieces helps you; avoid trading the pieces that blockade d5.
+@mistakes
+- Playing ...Ngf6 too early in the Classical and falling for Nd6# tricks (see the trap line).
+- Locking in the light bishop with ...e6 before ...Bf5 in the Advance.
+- Grabbing material with ...Bxf3 and ...Qxd4 in sharp lines without checking tactics.
+- Forgetting the pin on the Nf6 and Bf4/Bg5 ideas in the Exchange.
+@motifs
+- Nd6# mating pattern on an uncastled king when Black plays ...Ngf6 too soon in the Classical.
+- Bishop pins on f3 with ...Bg4 and trades that leave White with doubled pawns.
+- Counterattack on d4 with ...c5 and ...Nc6.
+- Queen on b6 attacking b2 and d4 in Advance and Exchange lines.
+@themes
+Caro-Kann_Defense | Caro-Kann Defense puzzles | Lichess puzzles from Caro-Kann games (opening-specific set)
+mateIn1 | Mate in 1 | The Nd6# pattern and similar quick mates
+smotheredMate | Smothered mate | Knight mates against a boxed-in king
+pin | Pin | Pins on the f3 and c6 squares
+fork | Fork | Knight forks after trades in the centre
+hangingPiece | Hanging piece | Loose pieces after bishop trades
+@line ck-classical | main | Classical: 4.Nxe4 Bf5 5.Ng3 Bg6 6.h4 h6 7.Nf3 Nd7 8.h5 Bh7 | positional,solid,easy | The main line: you trade the light bishop for White's good bishop and aim for a healthy structure with ...e6 and ...Ngf6. | Pick it as your main answer to 3.Nc3.
+1.e4 {White claims the centre.} c6 {The Caro-Kann: you prepare ...d5 with a solid structure.}
+2.d4 {White builds the centre.} d5 {You challenge it at once.}
+3.Nc3 {White defends e4.} dxe4 {You take, giving White the choice of recapture.}
+4.Nxe4 Bf5 {The bishop develops outside the pawn chain before ...e6: the idea of the whole opening.}
+5.Ng3 {White attacks the bishop.} Bg6 {The bishop retreats to g6, keeping its diagonal and preparing ...Bxd3.}
+6.h4 {White threatens h5 to trap or harass the bishop.} h6 {You stop h5-trap ideas and give the bishop h7.}
+7.Nf3 Nd7 {You develop the knight and prepare ...Ngf6 without hitting the d6 square.}
+8.h5 {White gains space and attacks the bishop.} Bh7 {The bishop retreats to h7, still on the diagonal.}
+9.Bd3 {White offers the bishop trade.} Bxd3 {You trade your good bishop for White's good bishop.}
+10.Qxd3 e6 {You solidify the structure and open the f8 bishop.} 11.Bf4 Ngf6 {You develop the second knight; the e4 and d5 squares are now covered.}
+12.O-O-O Be7 {Plan from here: castle short, play ...Qa5 or ...c5, and trade pieces; your structure is healthy and you have no weaknesses. This was long considered best play for both sides, so you can follow the explorer deeper.}
+@line ck-adv-short | main | Advance: 3.e5 Bf5 4.Nf3 e6 5.Be2 c5 6.Be3 (Short Variation) | positional,solid | You get the bishop out before ...e6 and attack the chain with ...c5; the Short Variation is the quiet White try. | Pick it as your main answer to 3.e5.
+1.e4 c6 2.d4 d5 3.e5 {White advances and gains space; you must break the chain.}
+Bf5 {The key move: the bishop gets out before ...e6 locks it in.}
+4.Nf3 e6 {You support d5 and prepare ...c5.} 5.Be2 c5 {You attack the base of White's chain.}
+6.Be3 cxd4 {You exchange the base pawn and open lines against d4.}
+7.Nxd4 Ne7 {Plan from here: you develop with ...Nbc6 and ...Ng6, hitting the Nd4 and e5; the structure is healthy and you have equal chances. Continue the theory in the explorer.}
+@line ck-adv-oo | side | Advance with 6.O-O Nc6 7.Be3 | positional | White castles first and brings the bishop to e3 later; you add a second attacker on d4. | Know it: the model line of the Short Variation.
+1.e4 c6 2.d4 d5 3.e5 Bf5 4.Nf3 e6 5.Be2 c5
+6.O-O Nc6 {You add a second attacker on d4 and develop the knight.}
+7.Be3 {White defends d4 and completes development. Plan from here: you continue with ...cxd4 or ...Nge7 depending on White's set-up; the central tension on d4 is your main source of play.}
+@line ck-adv-tal | side | Advance: Tal Variation 4.h4 h5 5.c4 e6 6.Nc3 | tactical,aggressive | White attacks the bishop at once with h4; you answer ...h5 and keep your structure. | Know it: the sharp White try against 3...Bf5.
+1.e4 c6 2.d4 d5 3.e5 Bf5
+4.h4 {The Tal Variation: White threatens h5 and g4 to harass the bishop.}
+h5 {The most accurate reply: you stop h5 and keep the bishop safe.}
+5.c4 {White hits the centre and supports d4.} e6 {You solidify the centre and open the f8 bishop.}
+6.Nc3 {White develops. Plan from here: you play ...Ne7 and ...Nd7, then ...c5 or ...f6 to break the chain; castle carefully because White's pawns have advanced.}
+@line ck-exchange | main | Exchange: 3.exd5 cxd5 4.Bd3 Nc6 5.c3 Nf6 6.Bf4 Bg4 7.Qb3 | positional,solid | White plays the quiet Exchange Variation; you develop with ...Nc6, ...Nf6 and ...Bg4 and defend against Qb3 accurately. | Pick it as your main answer to 3.exd5.
+1.e4 c6 2.d4 d5 3.exd5 {White exchanges and aims for a symmetrical structure.} cxd5 {You recapture with the c-pawn, opening the c-file.}
+4.Bd3 Nc6 {You develop and add pressure on d4.}
+5.c3 Nf6 {You develop the knight.}
+6.Bf4 Bg4 {The bishop develops outside the pawn chain and prepares to pin the knight once it reaches f3.}
+7.Qb3 Qd7 {You defend d5 and b7 at the same time and keep the structure safe. Plan from here: you continue with ...e6 and ...Bd6 to trade the dark-squared bishops; the position is equal and rewards accurate piece play.}
+@line ck-panov | main | Panov-Botvinnik Attack: 4.c4 Nf6 5.Nc3 e6 6.Nf3 Be7 | positional | An IQP structure arises; you blockade d5 and trade pieces. | Pick it as your main answer to 4.c4.
+1.e4 c6 2.d4 d5 3.exd5 cxd5 4.c4 {The Panov-Botvinnik Attack: White attacks d5 at once.}
+Nf6 {You develop and add pressure on d5.}
+5.Nc3 e6 {You support d5 solidly and open the f8 bishop.}
+6.Nf3 Be7 {You develop with ...Be7; 6...Bb4 is the other main idea.}
+7.cxd5 Nxd5 {You recapture with the knight and blockade d5.}
+8.Bd3 Nc6 {You develop with pressure on d4.} 9.O-O O-O {Plan from here: you aim at a blockade on d5, trade pieces and meet an IQP for White with ...Bf6 or ...Nf6; the position is healthy and equal.}
+@line ck-panov-bb4 | side | Panov: 6...Bb4 | positional | You pin the Nc3 instead of playing ...Be7; the position is slightly more active. | Know it: the other main idea at move 6.
+1.e4 c6 2.d4 d5 3.exd5 cxd5 4.c4 Nf6 5.Nc3 e6 6.Nf3
+Bb4 {You pin the knight and prepare ...O-O and ...dxc4 ideas.}
+7.cxd5 Nxd5 {You recapture with the knight.}
+8.Bd2 Nc6 {Plan from here: you develop with ...Nc6 and ...Nf6 or ...O-O, trade the dark bishops and aim for an equal IQP structure; know the typical Bd3 and O-O set-up for White.}
+@line ck-two-knights | main | Two Knights: 2.Nc3 d5 3.Nf3 Bg4 4.h3 Bxf3 5.Qxf3 e6 | positional,easy | White avoids d4 and plays Nc3 and Nf3; you pin the knight, trade it and play solid. | Pick it as your answer to 2.Nc3.
+1.e4 c6 2.Nc3 {White avoids the main line and prepares d4 with the knight developed.} d5 {You strike in the centre at once.}
+3.Nf3 Bg4 {You pin the Nf3: this is the logical and probably best reply.}
+4.h3 Bxf3 {You trade the bishop for the knight and double White's structure potential.}
+5.Qxf3 e6 {You solidify the centre and prepare ...Nf6 and ...Be7. Plan from here: you develop with ...Nf6, ...Nd7 and ...Bd6 and play ...dxe4 or ...c5 at the right moment; your structure is solid and equal.}
+@line ck-fantasy | side | Fantasy: 3.f3 e6 | positional,solid | White supports e4 with f3; the solid answer is ...e6, keeping your structure intact. | Pick it as your solid answer to 3.f3.
+1.e4 c6 2.d4 d5 3.f3 {The Fantasy Variation: White supports e4 and prepares Nc3 or Be3.}
+e6 {Probably the most solid response: you keep the structure and prepare ...Nf6 or ...dxe4.}
+4.Nc3 Nf6 {You develop and add pressure on e4. Plan from here: you can trade on e4 and play ...c5 or ...Bb4; White's f3 weakens his kingside so your play is comfortable.}
+@line ck-fantasy-gambit | side | Fantasy: 3...dxe4 4.fxe4 e5 | tactical,complex | You take the pawn and counter-attack the centre at once with ...e5. | Know it: the main gambit-style reply.
+1.e4 c6 2.d4 d5 3.f3
+dxe4 {You take the pawn: White must recapture and the centre opens.}
+4.fxe4 e5 {The main move: you attack the centre immediately.}
+5.Nf3 exd4 {Plan from here: you take the d4 pawn and aim for an open game; White will develop with Bc4 or Nxd4 and you must watch the f-file and your king, so check the explorer.}
+@line ck-trap-nd6 | trap | Classical trap: 4...Nd7 5.Qe2 Ngf6?? 6.Nd6# | tactical,easy | A famous trap against Black: after 4...Nd7 5.Qe2, ...Ngf6?? allows a smothered-style mate. The correct reply is ...e6. | Know it: the move you must never play.
+1.e4 c6 2.d4 d5 3.Nc3 dxe4 4.Nxe4
+Nd7 {The Smyslov-type move: the knight develops and prepares ...Ngf6.}
+5.Qe2 {White sets a trap: the queen backs up the Ne4 and prepares Nd6# if you play ...Ngf6.}
+Ngf6?? {This loses at once: the Nd7 blocks your own king.} 6.Nd6# {Checkmate: the Nd7 blocks the king, so Nd6 is mate. This is why ...Ngf6 must be avoided here.}
+@line ck-trap-avoid | main | After 5.Qe2 play 5...e6 | positional,easy | The safe answer to the Qe2 trap: ...e6 opens the bishop and the king, avoiding Nd6#. | Pick it: the correct way to meet 5.Qe2.
+1.e4 c6 2.d4 d5 3.Nc3 dxe4 4.Nxe4 Nd7 5.Qe2
+e6 {You prevent Nd6# by opening the f8 bishop, so Nd6+ can be captured with Bxd6; the bishop develops next. Plan from here: you develop with ...Ngf6, ...Be7 and ...O-O, keeping the position healthy; you must avoid the immediate ...Ngf6 trap.}

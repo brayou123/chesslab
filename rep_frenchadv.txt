@@ -1,0 +1,72 @@
+@opening frenchadv | white | French Advance
+@idea
+After 1.e4 e6 2.d4 d5 you play 3.e5, fixing the pawn chain d4-e5. You gain space on the kingside and cramp Black's light-squared bishop and knight (the "bad" French bishop on c8). Black has to attack your chain at its base with ...c5 and ...Qb6, so you support d4 with c3 and Nf3 and keep developing sensibly. The game is strategic: you want a kingside space advantage and attack, Black wants queenside play and a timely ...f6 break against e5.
+Source note: moves are machine-checked for legality; main/side labels and explanations come from my chess knowledge. Each line stops where my confidence ends, so continue those lines in the Lichess opening explorer. 3...c5 is the real main line; sources name the sub-lines with Nc6, Qb6 and Bd7 differently.
+@plans
+- Defend d4 (c3, Nf3, Be2/Bd3) and meet ...cxd4 with cxd4 so the chain stays intact.
+- Reroute the queen's knight with Na3-c2 (it supports d4 and leaves c3 for the pawn) when Black plays ...Nge7-f5.
+- Castle short and prepare a kingside attack with Bd3, Qe2, Ng5 or Bxh7+ ideas in suitable positions.
+- Meet ...Qb6 by defending b2 with a flexible plan: either a3 and b4/Nbd2, or Bd3 gambit with the Milner-Barry.
+@structure
+- Chain d4-e5 against Black's d5-e6: your space advantage on the kingside, Black's counter on the queenside.
+- Black's standard breaks are ...c5 against d4 and ...f6 against e5; neither can be allowed on good terms.
+- After ...cxd4 cxd4 you have a strong pawn on d4 supported by pieces and a half-open c-file for Black to use: do not forget the c-file.
+@keysquares
+- d4: the base of your chain, attacked by ...c5, ...Nc6, ...Qb6 and ...Nb4 ideas.
+- c2 and b2: weak squares if the queen's knight and Black's queen pressure them.
+- f5/e7: Black knight outpost after ...Nge7-f5; cover it with g4 or exchange.
+- g5/h5: your attacking squares once Black's light bishop is blocked.
+@endgames
+- Endgames are usually reasonable for you if you keep d4 and e5 healthy; Black's bad bishop on c8 is a long-term problem.
+- If the queenside pawns open, an endgame with a weak d4 pawn can favour Black: do not rush to trade queens.
+@mistakes
+- Allowing ...cxd4 and ...Nxd4 when d4 is only defended once.
+- Forgetting the Qb6 attack on b2 and d4 and losing a pawn to nothing.
+- Pushing g4 or f4 too early so the king gets exposed.
+- Leaving the Na3 offside after ...cxd4 cxd4 instead of bringing it to c2.
+@motifs
+- Qb6 plus ...Nxd4 tricks against an unprotected d4 pawn.
+- The Greek gift Bxh7+ in positions with the light bishop on d3 and a knight on g5.
+- ...Bxd4? tactics when the c3 pawn disappears.
+- The pawn fork e5-e6 or d4-d5 to open the position at a good moment.
+@themes
+French_Defense | French Defense puzzles | Lichess puzzles from French games (opening-specific set)
+advancedPawn | Advanced pawn | The e5 and d5 pawn advances
+pin | Pin | Pins on the c6 knight and the b4 square
+sacrifice | Sacrifice | Milner-Barry gambit and Bxh7+ sacrifices
+kingsideAttack | Kingside attack | Your typical plan after castling short
+trappedPiece | Trapped piece | Black pieces cramped behind the pawn chain
+@line fa-a3 | main | French Advance: 3...c5 4.c3 Nc6 5.Nf3 Qb6 6.a3 | positional,solid | You defend the base of the chain and stop ...Bb4 while keeping the queen's knight on the good d2 square. | Pick it as your main line.
+1.e4 {You claim the centre.} e6 {The French: a solid but slightly passive reply.}
+2.d4 {You build the classical centre.} d5 {Black challenges it at once.}
+3.e5 [key] {The Advance: you fix the pawn chain d4-e5, gain space and cramp Black's light-squared bishop.}
+c5 [key] {Black attacks the base of your chain.}
+4.c3 [key] {You support d4 and keep the chain solid.}
+Nc6 {Black adds a second attacker on d4.}
+5.Nf3 [key] {Develops and defends d4 a second time.}
+Qb6 {The queen attacks d4 (and b2 behind it): Black now has three pieces eyeing d4.}
+6.a3 {Prevents ...Bb4 and ...Nb4 ideas and prepares b4 or Nbd2. A quiet but useful move.}
+c4 {Black closes the queenside and fixes the d4 pawn.}
+7.Nbd2 {The knight takes the d2 square to support e4/f3 and prepares Be2, O-O and g4 ideas. Plan from here: develop with Be2 and O-O, prepare b3 or g4/h4 depending on Black's set-up; you have space and long-term kingside chances.}
+@line fa-be2 | side | French Advance: 6.Be2 cxd4 7.cxd4 Nge7 | positional | You develop the bishop and recapture on d4; the game turns into a fight around d4 and the knight on f5. | Know it: an alternative to 6.a3.
+1.e4 e6 2.d4 d5 3.e5 c5 4.c3 Nc6 5.Nf3 Qb6
+6.Be2 {Develops and prepares castling; d4 is defended indirectly because ...Nxd4 allows Nxd4 Qxd4 and the queen is exposed.}
+cxd4 {Black takes.} 7.cxd4 {You keep the pawn chain intact.} Nge7 {Black heads for f5.}
+8.Nc3 {Develops and supports d4 (and prepares Na4 hitting the queen).} Nf5 {Black reaches the outpost. Plan from here: Na4 attacks the queen and then Black's king's bishop and queen need care; you keep an edge with Be3/O-O.}
+@line fa-milner | side | Milner-Barry Gambit: 6.Bd3 cxd4 7.cxd4 Bd7 8.O-O | tactical,aggressive,risky | You sacrifice the d4 pawn for rapid development and open lines on the king. Dynamic and tricky. | Pick it if you like attacking play and are ready to learn the follow-up.
+1.e4 e6 2.d4 d5 3.e5 c5 4.c3 Nc6 5.Nf3 Qb6
+6.Bd3 [key] {The Milner-Barry Gambit: you develop with tempo and let Black take on d4.}
+cxd4 7.cxd4 {You recapture so d4 is again a pawn.} Bd7 {Black develops and prepares ...Nxd4.}
+8.O-O [key] {You castle and offer the d4 pawn: you are ahead in development and Black's queen is exposed.}
+Nxd4 {Black accepts the pawn.} 9.Nxd4 {You trade the active knight to pull the queen forward.} Qxd4 {The queen takes a second pawn and centralises.}
+10.Nc3 {You develop with tempo: the knight eyes b5 and d5 and Re1 will follow. Plan from here: you give up two pawns for a big lead in development against the uncastled king; the follow-up is theoretical and exact, so check the explorer before using it.}
+@line fa-bd7 | side | French Advance: 5...Bd7 6.Be2 Nge7 7.Na3 | positional,solid | Black develops the bishop; you use the Na3-c2 manoeuvre to support d4. | Know it: a very common solid reply.
+1.e4 e6 2.d4 d5 3.e5 c5 4.c3 Nc6 5.Nf3
+Bd7 {Black develops the bishop and prepares ...Nge7.}
+6.Be2 {Develops and prepares castling.} Nge7 7.Na3 [key] {The queen's knight heads for c2 (supporting d4) and leaves the c3 square for the pawn.}
+cxd4 8.cxd4 {You recapture with the pawn.} Nf5 {Black reaches the outpost.}
+9.Nc2 {The knight reaches c2, supports d4 and eyes the e3 square. Plan from here: Be3, O-O and h4 ideas; Black attacks d4 but it is well covered.}
+@line fa-qb6-transp | transposition | Move-order check: 4...Qb6 | positional | If Black plays 4...Qb6 first, you can still reach the same structures with 5.Nf3 Nc6. | Know it so that move-order tricks do not matter.
+1.e4 e6 2.d4 d5 3.e5 c5 4.c3
+Qb6 {Black attacks d4 and b2 at once.}
+5.Nf3 {Defends d4 and develops.} Nc6 {Plan from here: you are in the main line (see fa-a3 and fa-be2) with the same ideas: a3 or Be2.}

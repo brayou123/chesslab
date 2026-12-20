@@ -1,0 +1,77 @@
+@opening slav | black | Slav
+@idea
+Against 1.d4 you play ...d5 and answer 2.c4 with 2...c6: you support the d5 pawn with a pawn, so you can take on c4 later and your light-squared bishop develops outside the pawn chain (...Bf5) before you play ...e6. It is a sound, resilient defence that mixes the safety of the Caro-Kann with active counter-play on the queenside. After 3.Nf3 Nf6 4.Nc3 you choose between the pure Slav (4...dxc4 with ...Bf5) and the Semi-Slav (4...e6), which leads to sharp, deeply studied lines (Meran, Botvinnik, Moscow). Your structure is solid in every case; what you must know is the move order against each White set-up.
+Source note: moves are machine-checked for legality. The Czech main line (3.Nf3 Nf6 4.Nc3 dxc4 5.a4 Bf5 6.e3 e6 7.Bxc4 Bb4 8.O-O O-O), the Exchange Variation (3.cxd5 cxd5) and the Semi-Slav move 4...e6 were checked against a published source; the Meran, Botvinnik and Moscow move orders and all explanations are from my own chess knowledge and are not externally verified, so check them in the Lichess opening explorer before relying on the end of a line.
+@plans
+- Czech main line: regain the pawn with ...Bf5, ...e6 and ...Bb4; castle and then play ...Nbd7 or ...Nbd7-b6 while keeping a solid centre.
+- Exchange: do not fear symmetry; develop ...Nf6, ...Nc6 and ...Bf5, trade pieces, and aim for dynamic equality.
+- Semi-Slav: go for ...e6 and ...Nbd7 and then choose between the Meran (…dxc4, …b5) and the sharper Botvinnik/Moscow lines when White plays Bg5.
+- Meran: take the pawn, play ...b5 and ...a6 and strike with ...c5 at the right moment to open the position for your bishop on b7.
+@structure
+- Slav: pawns c6-d5 with the light bishop outside; White has the centre, you have a healthy position.
+- Semi-Slav: pawns c6-d5-e6 with the light bishop inside until ...b5 and ...Bb7; you accept some passivity for later queenside play.
+- Exchange: symmetrical pawn structure; the fight is about piece activity, not pawn structure.
+@keysquares
+- c4: the pawn you take and then hold with ...b5 (Semi-Slav) or regain (Slav).
+- e4: the central break square for White; control it with ...Bf5 and ...Nd7.
+- b3 and a2-g8 diagonal: the queenside squares you use in the Meran.
+- e5 and c5: your central breaks, ...e5 in the Slav and ...c5 in the Semi-Slav.
+@endgames
+- Slav endgames are typically equal and low-risk; the pawn structure is healthy and the light bishop is active.
+- In the Semi-Slav the structure after ...b5 and ...c5 can leave an isolated pawn; be careful before trading queens.
+@mistakes
+- Playing ...e6 too early in the Slav and locking the light bishop in.
+- Taking on c4 and failing to hold the pawn in the Semi-Slav (an avoidable pawn loss).
+- Falling for the Bg5 and e4-e5 tactics in the Botvinnik without knowing the line.
+- Allowing the exchange on d5 and then trading the wrong pieces in the Exchange.
+@motifs
+- ...Bf5 and ...Bb4 pins and trades on c3.
+- The ...b5 and ...c5 queenside pawn breaks in the Meran.
+- Sacrifices on g5 and e5 in the Botvinnik.
+- The knight jump to d5 and queenside counterplay in the Exchange.
+@themes
+pin | Pin | Pins against the c3 knight and the f3 knight
+fork | Fork | Knight forks in the centre after pawn breaks
+sacrifice | Sacrifice | Piece sacrifices in the Botvinnik and Meran
+hangingPiece | Hanging piece | Loose pieces after pawn exchanges
+advancedPawn | Advanced pawn | The e5 and c5 pawn breaks
+@line sl-czech | main | Slav main line (Czech): 4...dxc4 5.a4 Bf5 6.e3 e6 7.Bxc4 Bb4 8.O-O O-O | positional,solid,easy | The pure Slav: you take on c4, develop the bishop outside and regain the pawn with a solid position. | Pick it as your main line against 3.Nf3 Nf6 4.Nc3.
+1.d4 {White claims the centre.} d5 {You answer symmetrically.}
+2.c4 {The Queen's Gambit: White offers a pawn.} c6 {The Slav: you support d5 with a pawn and keep the light bishop free.}
+3.Nf3 Nf6 {You develop and control e4 and d5.}
+4.Nc3 dxc4 {The Slav main move: you take the pawn and plan to hold it with ...b5 or regain the position with ...Bf5.}
+5.a4 Bf5 {You develop the bishop outside the pawn chain before ...e6; this stops White from establishing e4.}
+6.e3 {White prepares to take back on c4.} e6 {You solidify and open the f8 bishop.}
+7.Bxc4 Bb4 {You pin the knight and prepare ...O-O.}
+8.O-O O-O {Plan from here: you develop with ...Nbd7 and ...Qe7, keep the structure healthy and aim for ...e5 or ...c5; this is a fairly quiet game and equal.}
+@line sl-exchange | main | Exchange: 3.cxd5 cxd5 4.Nc3 Nf6 5.Bf4 Nc6 6.e3 Bf5 | positional,easy | White exchanges and aims for a symmetrical, quiet structure; you play for equal activity. | Pick it as your answer to 3.cxd5.
+1.d4 d5 2.c4 c6 3.cxd5 {White exchanges on d5: the structure becomes symmetrical and drawish.} cxd5 {You recapture with the c-pawn and open the c-file.}
+4.Nc3 Nf6 {You develop and control the centre.}
+5.Bf4 Nc6 {You develop the knight and pressure d4.}
+6.e3 Bf5 {Plan from here: you complete development with ...e6, ...Be7 and ...O-O, use the c-file and avoid Qb3 tricks; the position is equal and the symmetry is not a problem if you keep the pieces active.}
+@line sl-semi | main | Semi-Slav: 4.Nc3 e6 5.e3 Nbd7 6.Bd3 dxc4 7.Bxc4 b5 | tactical,complex | You support d5 with ...e6 and plan ...dxc4 and ...b5 to hold the pawn. The result is a solid but sharp position. | Pick it as your answer to 4.Nc3 if you want a rich fighting game.
+1.d4 d5 2.c4 c6 3.Nf3 Nf6 4.Nc3
+e6 {The Semi-Slav: you support d5 with a second pawn and keep a very solid centre.}
+5.e3 Nbd7 {You develop the knight and prepare ...dxc4 and ...e5.}
+6.Bd3 dxc4 {You take the pawn: White's bishop on d3 loses time after Bxc4.}
+7.Bxc4 b5 {You gain queenside space and tempo on the bishop.}
+@line sl-meran | main | Meran: 8.Bd3 a6 9.e4 c5 10.e5 cxd4 11.Nxb5 axb5 | tactical,complex,risky | The classical Meran: you break the centre with ...c5 and accept a sharp, forcing position. | Pick it as your main continuation after 7...b5.
+1.d4 d5 2.c4 c6 3.Nf3 Nf6 4.Nc3 e6 5.e3 Nbd7 6.Bd3 dxc4 7.Bxc4 b5
+8.Bd3 {The bishop retreats and keeps the queenside pawns under pressure.} a6 {You support the b5 pawn and prepare ...c5.}
+9.e4 {White takes the centre.} c5 {You strike at the centre at once.}
+10.e5 {White attacks the Nf6.} cxd4 {You take the pawn and open the c-file.}
+11.Nxb5 {White takes the b5 pawn: this is the critical test.} axb5 {You take the knight and the position becomes very sharp. Plan from here: after 12.exf6 you must know the follow-up; this is deep theory, so study it in the explorer before relying on it.}
+@line sl-botvinnik | main | Botvinnik: 5.Bg5 dxc4 6.e4 b5 7.e5 h6 8.Bh4 g5 | tactical,complex,risky | The most famous Semi-Slav line: you take on c4, play ...b5 and ...g5, and accept a razor-sharp fight. | Pick it only if you are ready to memorise it.
+1.d4 d5 2.c4 c6 3.Nf3 Nf6 4.Nc3 e6
+5.Bg5 {The Botvinnik System: White develops the bishop with a pin on the Nf6 before e3.}
+dxc4 {You take the pawn and open the centre.}
+6.e4 {White takes the centre.} b5 {You hold the pawn and gain space.}
+7.e5 {White attacks the Nf6.} h6 {You attack the bishop: the sharp main move.}
+8.Bh4 g5 {You trade the pin by pushing g5: you accept a sharp position.}
+9.Nxg5 {White sacrifices a knight for the attack.} hxg5 {You take the knight.}
+10.Bxg5 Nbd7 {You develop the knight and defend.} 11.exf6 Bb7 {Plan from here: you develop with ...Bb7 and ...c5 for counterplay; this is razor-sharp theory, so continue in the explorer.}
+@line sl-moscow | side | Moscow: 5.Bg5 h6 6.Bh4 dxc4 7.e4 g5 8.Bg3 b5 | tactical,complex | You ask the bishop first with ...h6 before taking on c4; the Moscow Variation is a sharper, strategic version of the Semi-Slav. | Know it: the other main reply to 5.Bg5.
+1.d4 d5 2.c4 c6 3.Nf3 Nf6 4.Nc3 e6 5.Bg5
+h6 {The Moscow Variation: you ask the bishop at once.}
+6.Bh4 dxc4 {You take the pawn.} 7.e4 g5 {You attack the bishop and gain space.}
+8.Bg3 b5 {You support the pawn on c4 and keep the structure. Plan from here: you play ...Bb7 and ...Nbd7, then ...Bg7; the position is sharp, and you must know the follow-up from the explorer.}

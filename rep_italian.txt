@@ -1,0 +1,183 @@
+@opening italian | white | Italian Game
+@idea
+You develop the bishop to c4 where it eyes f7 (the weakest square in Black's camp, guarded only by the king), castle early and fight for the centre with c3 + d4 or with the slower d3 plan. Black's third move sets the character of the game: 3...Bc5 is the classical Giuoco Piano, 3...Nf6 the active Two Knights Defense (Black counter-attacks e4), 3...Be7 the passive Hungarian Defense. Everything here is built on three weapons: pressure on f7, a strong pawn centre (e4 + d4), and fast development.
+Source note: the move sequences are checked for legality by the machine; which line is main/side and the explanations come from my chess knowledge, so cross-check critical lines in the Lichess opening explorer.
+@plans
+- Slow plan (Giuoco Pianissimo): c3, d3, O-O, Re1, h3, a4, Nbd2-f1-g3, then the d4 break when Black cannot meet it. Low risk, rich manoeuvring game.
+- Fast plan (Classical): c3 and d4 at once. You open the centre with tempo on Black's bishop and get a big pawn pair e4/d4, at the price of sharper play where tactics decide.
+- Gambit plan (Evans, Fried Liver, Max Lange): invest material for development and an attack on the uncastled king. Exact move orders matter, so these lines must be memorised.
+@structure
+- After c3 + d4 and exd4 cxd4 you own the centre (pawns d4/e4). Black's counter is ...d5 to break it; if you meet ...d5 with exd5 the d4 pawn can become an isolated pawn, which is fine while your pieces are active.
+- In the Pianissimo the centre stays closed (e4 against e5, c3/d3 against ...d6/...c6 ideas). Whoever breaks first with d4 / ...d5 under the best conditions gets the better game; your a4 and h3 are small useful moves while you wait.
+@keysquares
+- f7: the permanent target (Bc4 plus Ng5, Qf3 or Qh5). Never leave f7 un-attacked without a reason.
+- d4 and e5: your break d4 and the pawn push e4-e5 that gains time against a knight on f6.
+- d5: Black's equalising break ...d5, and the square Qb3 plus Bc4 hit in the main line.
+- b4 and g5: Bb4+ is Black's check against c3 setups; Bg5 is your pin on the Nf6.
+@endgames
+- Quiet Pianissimo lines usually simplify into level endgames; your small plus is space and the better pawn structure if Black has allowed d4.
+- In the Classical lines you often reach positions with an isolated d-pawn: trade pieces carefully, because the IQP is stronger with pieces on the board.
+@mistakes
+- Playing d4 too early (before c3 and castling) loses a pawn to ...exd4 and ...Nxe4 tricks.
+- Taking on f7 without enough support: Bxf7+ and Nxf7 only work when the follow-up check (Qf3+, Qh5+) is ready.
+- Forgetting ...Nxe4 in Piano lines when your e4 pawn is not defended (Re1 or Nbd2 first).
+- Blackburne Shilling greed: grabbing e5 and f7 when Black offers 3...Nd4.
+@motifs
+- Bxf7+ sacrifice dragging the king out, then Qf3+/Qh5+.
+- Ng5 plus Bc4 double attack on f7.
+- Discovered attack along the e-file after the e-pawn moves or is exchanged (Re1).
+- Pin on the Nf6 with Bg5.
+- The fork trick Nxe5 when Black takes on d4 too early.
+@themes
+Italian_Game | Italian Game puzzles | Lichess puzzles taken from real Italian Game games (opening-specific set)
+attackingF2F7 | Attacking f2/f7 | The Bc4 plus Ng5/Qf3 attack on f7 is the soul of this opening
+fork | Fork | Knight forks after ...Nxe4 or Nxf7 tricks
+pin | Pin | Bg5 pins and Re1 pins along the e-file
+sacrifice | Sacrifice | Bxf7+, Nxf7 and gambit sacrifices
+discoveredAttack | Discovered attack | e-file discoveries in the d4 lines
+exposedKing | Exposed king | Fried Liver and Max Lange positions
+kingsideAttack | Kingside attack | The typical middlegame after castling short
+@line gp-classical | main | Giuoco Piano: Classical, 7.Bd2 | positional,solid,easy | The most logical main line: build the big centre with c3+d4, trade the annoying bishop on b4 and use Qb3 against d5. | Pick it if you want a clean, principled game that is not too risky.
+1.e4 {You claim the centre and open the diagonals for your bishop and queen. Every line in this file starts here.} e5 {Black mirrors: a symmetrical fight for the centre.}
+2.Nf3 {Develops with tempo: it attacks e5 and prepares castling.} Nc6 {Black defends e5.}
+3.Bc4 [key] {The Italian bishop. It eyes f7, the square guarded only by the king, and clears the way for castling. From here Black chooses between Bc5, Nf6 and Be7.}
+Bc5 {Black copies you: the bishop eyes f2. This is the Giuoco Piano ("quiet game").}
+4.c3 [key] {Prepares d4. After c3 the threat d4 hits the bishop and builds a classical pawn centre.}
+Nf6 {Black develops and attacks e4.}
+5.d4 [key] {Strikes at once. If Black does nothing you have a dominating centre; the pawn on c3 gives it support.}
+exd4 {Black takes. Declining with ...Bb6 lets you keep the centre with dxe5.}
+6.cxd4 {Recapture with the c-pawn: now you hold d4 + e4 and the Bc5 is attacked.}
+Bb4+ {Black's bishop escapes with check. It also threatens ...Nxe4 because Bb4 pins the c3-square.}
+7.Bd2 [key] {The solid answer: block with the bishop and offer a trade. 7.Nc3 is the sharper Moller Attack (see the next line).}
+Bxd2+ {Black trades the bishop.}
+8.Nbxd2 {Recapture with the knight, not the queen: the knight on d2 defends e4, so ...Nxe4 is no longer a free pawn.}
+d5 {Black's thematic break. Without it your centre becomes too strong.}
+9.exd5 {You open the position while Black's king is still in the centre.}
+Nxd5 {The knight recaptures and sits in the centre.}
+10.Qb3 [key] {Double purpose: Qb3 and Bc4 both attack the Nd5 (two attackers against one defender) and Qb3 also eyes b7. Black has to defend precisely.}
+Nce7 {The only comfortable defence: the knight protects d5 and covers c6.}
+11.O-O {You complete development before anything else.} O-O 12.Rfe1 {Rook to the open file where Black's Ne7 and the centre are weak.} c6 {Black solidifies d5. Next you continue with a4 and Ne4 ideas.} {Plan from here: an equal-looking but pleasant middlegame; you press with Ne4, a4 and pieces towards the king, while the isolated d4 pawn is covered by the knight on d2 and rooks.}
+@line gp-moller | main | Giuoco Piano: Moller Attack (7.Nc3 Nxe4) | tactical,aggressive,risky,complex | You sacrifice a pawn for a lead in development and an attack on the king in the centre. Very sharp; theory goes deeper than here. | Pick it if you like initiative and are ready to memorise precise lines.
+1.e4 e5 2.Nf3 Nc6 3.Bc4 Bc5 4.c3 Nf6 5.d4 exd4 6.cxd4 Bb4+
+7.Nc3 [key] {The Moller Attack: instead of blocking with the bishop you develop and let Black take e4. You pay a pawn for open lines and tempi.}
+Nxe4 {The critical test: Black grabs the pawn.}
+8.O-O [key] {You castle and ignore the threat to your knight: king safe, rook ready for e1.}
+Bxc3 {Black takes the knight that was attacking his Ne4. 8...Nxc3 is the other main try.}
+9.d5 [key] {The Moller point. 9.bxc3 would allow ...Nxc3 hitting your queen, so you hit the Nc6 with the pawn instead. Black's Ne4 and Nc6 are both under attack and he cannot save everything.}
+Bf6 {The bishop returns to defend and eyes the long diagonal.}
+10.Re1 {Attacks the Ne4. Now both Black knights are in trouble: Nc6 is attacked by d5, Ne4 by the rook.}
+Ne7 {Black saves the c6-knight with tempo on d5, but the Ne4 falls.}
+11.Rxe4 {You win the piece back: you are down one pawn but ahead in activity, and Black's king is still in the centre.}
+d6 {Black blocks the e-file and keeps the Ne7 protected.}
+12.Bg5 {Removes Black's active defender, the Bf6, and opens g5 for your knight.}
+Bxg5 13.Nxg5 {Your knight hits f7 and h7 and the rook on e4 pressures e7. Plan from here: you keep the initiative for the pawn while Black's king is still in the centre. Theory continues with 13...h6 14.Qe2 and is forcing; check it in the explorer.}
+@line gp-moller-d5 | side | Moller Attack: 7...d5 (the solid reply) | positional,solid | Black returns the pawn at once with 7...d5 and heads for a simplified, roughly equal position. | Know it so that a calm reply does not surprise you.
+1.e4 e5 2.Nf3 Nc6 3.Bc4 Bc5 4.c3 Nf6 5.d4 exd4 6.cxd4 Bb4+ 7.Nc3
+d5 {Black's alternative to the pawn grab: he opens the centre himself and gets the bishop pair out.}
+8.exd5 {You take, opening the e-file against the king.}
+Nxd5 9.O-O {Castle first: the king is safe and the rook joins the e-file.}
+Be6 {Black develops with a defender of d5.}
+10.Bg5 {Attacks the queen with tempo and forces ...Be7.} Be7 11.Bxd5 {Removes the central knight so that the trades leave Black's pieces awkward.} Bxd5 12.Nxd5 {You trade into a simpler position where your pieces are active.} Qxd5 13.Bxe7 {Removes Black's bishop, his best defender.} Nxe7 {Plan from here: Black's king is still in the centre and Re1 hits the Ne7; the isolated d4 pawn is the price, so keep your rooks active. Roughly level.}
+@line pianissimo | main | Giuoco Pianissimo (c3 + d3, slow plan) | positional,solid,easy | The quiet main system: c3, d3, O-O, Re1, h3, a4 and the knight tour to g3. Few forced lines, mostly understanding. | Pick it if you want a low-risk game and prefer plans to memorisation.
+1.e4 e5 2.Nf3 Nc6 3.Bc4 Bc5 4.c3 Nf6
+5.d3 [key] {The Pianissimo ("very quiet game"): you keep the centre flexible, defend e4 and avoid the tactical ...Nxe4 problems of 5.d4. The d4 break comes later, when you choose.}
+d6 {Black plays a solid ...d6 to support e5.}
+6.O-O {Castle: king safe before the manoeuvring starts.} O-O
+7.Re1 {Supports e4 and prepares Nbd2-f1-g3.} a6 {Black prepares ...Ba7 so the bishop keeps its diagonal; ...a6 also stops Bb5 ideas.}
+8.a4 [key] {Prevents ...b5 and keeps your bishop on the a2-g8 diagonal. A small, typical Pianissimo move.}
+Ba7 {The bishop keeps the diagonal to f2 and avoids being kicked by d4.}
+9.h3 {Stops ...Bg4 and makes room for the bishop to retreat; also prepares d4 without a pin on the knight.}
+h6 {Black prevents Bg5 as well.}
+10.Nbd2 {Knight to d2, heading for f1 and g3.}
+Re8 11.Nf1 {The knight reroutes to g3 or e3.} Be6 {Black challenges your bishop.}
+12.Bxe6 {Trades the bishop: a perfectly normal choice; 12.Bb3 keeps the tension.} Rxe6 13.Ng3 {Plan from here: you play for d4 with pieces behind it, Nh4/Nf5 ideas and a4-a5. Black counter: ...d5 or ...Qd7 and ...Nd7. A strategic equal game where understanding beats memory.}
+@line pianissimo-transp | transposition | Two Knights 4.d3 transposes to the Pianissimo | positional,solid | After 3...Nf6 you can play 4.d3 and reach the same quiet structures as the Pianissimo. | Know it: it is a safe way to avoid Ng5 theory.
+1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6
+4.d3 {The quiet answer to the Two Knights: you avoid all Ng5 theory and keep a flexible position.} Bc5 5.c3 {Same set-up as the Pianissimo, just a different move order.} d6 6.O-O {Castle first.} O-O 7.Re1 {Supports e4.} {Plan from here: this is exactly the Pianissimo position; continue with a6 a4 Ba7 h3 and Nbd2-f1-g3.}
+@line evans | main | Evans Gambit: Normal line (7.O-O d6 8.cxd4 Bb6) | aggressive,tactical,risky,complex | You give the b-pawn to deflect the bishop and then build c3 + d4 with a huge lead in development. | Pick it if you love attacking positions and can memorise the theory.
+1.e4 e5 2.Nf3 Nc6 3.Bc4 Bc5
+4.b4 [key] {The Evans Gambit: sacrifice a pawn to drag the bishop away, then play c3 and d4 with tempo. You trade a pawn for time and the centre.}
+Bxb4 {Black accepts. Declining with 4...Bb6 is an important alternative (see below).}
+5.c3 [key] {Attacks the bishop and prepares d4: this is the whole point of the gambit.}
+Ba5 {The main retreat: the bishop keeps pressure on the e1-a5 diagonal and eyes c3/d2.}
+6.d4 [key] {Strikes the centre.}
+exd4 {Black accepts a second pawn.}
+7.O-O {You castle and let Black take on c3: pieces come out with tempo, Black's king is still in the centre.}
+d6 {Black defends the centre solidly and prepares to trade your dangerous bishop.}
+8.cxd4 {You recapture and have a strong pawn centre d4/e4. Black is a pawn up, but undeveloped.}
+Bb6 {Black retreats safely to b6.}
+9.Nc3 [key] {Developing with the idea Na4 trading Black's key bishop and e5 pushes. This is the "normal position" of the Evans Gambit: Plan from here: e5, Nd5 and Bg5 / Ba3 ideas, keeping the initiative while Black fights to consolidate the extra pawn.}
+@line evans-compromised | side | Evans Gambit: Compromised Defence (5...Be7) | tactical,complex | Black declines to retreat to a5 and goes 5...Be7. You win a pawn back immediately with Nxe5 and get a lead in development. | Know it: a common practical alternative.
+1.e4 e5 2.Nf3 Nc6 3.Bc4 Bc5 4.b4 Bxb4 5.c3
+Be7 {The "compromised defence": Black retreats the other way and invites d4.}
+6.d4 {The point: strike at once.} Na5 {Black wants to trade your strong bishop.}
+7.Nxe5 {You win the e5 pawn back at once.} Nxc4 {Black trades the dangerous bishop.}
+8.Nxc4 {You recapture, the knight is well placed.} d5 {Black strikes in the centre; otherwise the d4 pawn dominates.}
+9.exd5 {You open the centre; the Black queen has to recapture.} Qxd5 10.Ne3 {Plan from here: the knight attacks the queen with tempo and you are better developed; material is level because both sides gave a pawn and a minor piece. Keep the initiative with O-O, Qb3 and Nc3.}
+@line evans-declined | deviation | Evans Gambit Declined (4...Bb6) | positional,solid | Black refuses the pawn and retreats the bishop. You keep the better development and the bind. | Know it: a good practical answer for Black.
+1.e4 e5 2.Nf3 Nc6 3.Bc4 Bc5 4.b4
+Bb6 {Black declines the gambit and returns the bishop to a safe diagonal.}
+5.a4 {The point: you threaten a5, trapping or at least dislodging the bishop.} a6 {Black prevents a5 ideas.}
+6.Nc3 {Develops and builds the centre. Plan from here: play d3 and pieces out, you have more space; the bishop on b6 is passive and you can keep the initiative with d4 when ready.}
+@line tk-main | main | Two Knights: 4.Ng5 d5 5.exd5 Na5 | tactical,positional | The critical main line. White wins a pawn; Black has the bishop pair and fast development. | Pick it as your main answer to the Two Knights.
+1.e4 e5 2.Nf3 Nc6 3.Bc4
+Nf6 {The Two Knights Defense: Black counter-attacks e4 instead of copying your bishop.}
+4.Ng5 [key] {The principled test: Bc4 plus Ng5 double up on f7, so Black must react at once or lose a pawn.}
+d5 {Black's only good reply: it blocks the c4-g8 diagonal and attacks the bishop.}
+5.exd5 {You capture; now Black chooses between 5...Nxd5 (Fried Liver) and 5...Na5.}
+Na5 [key] {Best: the knight attacks the bishop and avoids the Nxf7 shot. The price is a pawn and a knight on the rim.}
+6.Bb5+ [key] {The bishop retreats with check: Black must block, and you keep the extra pawn.}
+c6 {Black blocks the check and counter-attacks the bishop.}
+7.dxc6 {You take the pawn: the bishop on b5 is still attacked, but taking gives you the extra pawn.} bxc6
+8.Be2 {The bishop retreats to safety and keeps the kingside defended.}
+h6 {Black kicks the Ng5.}
+9.Nf3 {The knight returns to the centre. You are a pawn up, and the Ng5 was losing time.}
+e4 {Black gains time: the pawn attacks your knight again.}
+10.Ne5 {The knight centralises where it hits c6 and f7.}
+Bd6 {Black attacks the Ne5.}
+11.d4 {Supports the knight and challenges e4.} exd3 12.Nxd3 {You recapture and keep the extra pawn.} Qc7 {Plan from here: you keep the extra pawn and finish development with Nd2 and O-O; Black has the bishop pair and open lines, so watch for ...Ne4 and ...Bg4 ideas.}
+@line tk-fried-liver | trap | Fried Liver Attack (5...Nxd5? 6.Nxf7) | tactical,aggressive,risky | If Black grabs on d5 you sacrifice the knight on f7 and hunt the king. A famous attacking line; learn the first moves exactly. | Pick it as the punishment for the greedy 5...Nxd5.
+1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6 4.Ng5 d5 5.exd5
+Nxd5 {Black recaptures: a natural move that falls into the trap.}
+6.Nxf7 [key] {The Fried Liver Attack: you sacrifice a knight to drag the king out of its shelter.}
+Kxf7 {Forced: otherwise you take on d8 or h8.}
+7.Qf3+ {Check: the queen hits f-file and the Nd5 is now attacked twice.}
+Ke6 {The king runs to e6: the other squares are worse for Black.}
+8.Nc3 [key] {Attacks the pinned Nd5 and brings a new piece into the attack.}
+Nb4 {The Nd5 is pinned by your bishop, so the other knight counter-attacks c2.}
+9.Qe4 {Defends c2 and hits the Nd5 and Nb4.}
+c6 {Black defends the Nd5.}
+10.a3 {Kicks the knight.} Na6 {Plan from here: the Black king stays on e6, so you play d4 next and open the position; the Black knights are badly placed. This line is long theory, so reach this position first.}
+@line italian-gambit | side | Italian Gambit: Max Lange Attack (4.d4) | tactical,aggressive,risky | You open the centre at once with d4 and castle; after 6.e5 the play is forcing and very sharp. | Pick it if you want maximum attack against the Two Knights.
+1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6
+4.d4 [key] {The gambit: you open the centre before Black can finish development. The d4 break is a theme of the Italian.}
+exd4 {Black accepts the pawn.}
+5.O-O [key] {You castle and ignore the pawn: lead in development.}
+Bc5 {Black develops and eyes f2.}
+6.e5 [key] {The Max Lange point: the pawn attacks the knight on f6. Black must respond immediately.}
+d5 {Black counter-attacks the bishop.}
+7.exf6 {You capture the knight.} dxc4 {Black captures the bishop.}
+8.Re1+ [key] {The rook check on the e-file: the king cannot castle.}
+Be6 {The bishop blocks. Black also has other blocks, and then you can choose between 9.Bg5 and 9.Ng5.} {Plan from here: Black is a pawn up (the d4 pawn) but his king is stuck in the centre and you lead in development. You now choose between 9.Bg5 and 9.Ng5, both sharp known theory; check the explorer.}
+@line italian-gambit-bc5 | transposition | Italian Gambit via 3...Bc5 4.d4 exd4 5.O-O Nf6 | tactical,aggressive | Playing 3...Bc5 and then 4.d4 you reach the same Max Lange positions if Black plays 5...Nf6. | Know it so that 3...Bc5 does not lose the d4 option.
+1.e4 e5 2.Nf3 Nc6 3.Bc4 Bc5
+4.d4 {The same central break against the Giuoco Piano set-up.} exd4 5.O-O {Castle and let Black take.} Nf6 6.e5 {The Max Lange push: the pawn hits the knight.} d5 7.exf6 {You capture the knight.} dxc4 8.Re1+ {Check on the e-file: the king cannot castle.} Be6 {Plan from here: this is the Max Lange position reached by another move order; see the Max Lange line above.}
+@line italian-gambit-nxe4 | deviation | Italian Gambit: 5...Nxe4 | tactical,complex | Black avoids Max Lange with 5...Nxe4. You get a big lead in development for a pawn. | Know it: the other common answer to 5.O-O.
+1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6 4.d4 exd4 5.O-O
+Nxe4 {Black grabs the second pawn.}
+6.Re1 {The rook attacks the knight: the e-file is yours.} d5 {Black blocks and counters.}
+7.Bxd5 {You win the pawn back by trading the bishop; the queen recapture will be chased by the knight.} Qxd5 8.Nc3 {Attacks the queen and the Ne4 at the same time.} Qa5 9.Nxe4 {You win the knight back.} Be6 {Plan from here: Black has an extra pawn but his king is still in the centre; you continue with Bg5 or Neg5 ideas. Theory goes on; check the explorer.}
+@line hungarian | side | Hungarian Defense (3...Be7) | positional,easy | Black plays the passive 3...Be7. You take the centre with d4 and keep a comfortable space advantage. | Pick it as a simple, safe answer to 3...Be7.
+1.e4 e5 2.Nf3 Nc6 3.Bc4
+Be7 {The Hungarian Defense: very solid, but passive. Black avoids all your tactics and just develops.}
+4.d4 {You take the centre. Black has no good way to hold e5 and also keep a compact position.} exd4 5.Nxd4 {You recapture with the knight: it is well centralised.} Nf6 6.Nc3 {Develops and defends e4.} O-O 7.O-O {Plan from here: you have more space and a safer king; follow up with Re1, Bg5 or Nf5 ideas and use the extra space.}
+@line blackburne | trap | Blackburne Shilling Gambit (3...Nd4?!) | tactical,easy | Black offers 3...Nd4 hoping you grab on e5 and f7, which loses to a mating trap. The safe move is 4.Nxd4. | Know it: a classic trap line for the opponent.
+1.e4 e5 2.Nf3 Nc6 3.Bc4
+Nd4 {A trick: the knight attacks the f3-knight and sets a mate trap if you take on e5.}
+4.Nxe5 [trap] {The greedy move: the knight takes the pawn and attacks f7, but it falls for the trap.}
+Qg5 {The queen hits e5 and g2.}
+5.Nxf7 {The knight takes f7, attacking the queen and rook: but you have walked into the trap.} Qxg2 {The queen takes g2 and hits the rook h1 and e4.}
+6.Rf1 {Attacks nothing: this is the only way to save the rook.} Qxe4+ {Check on the e-file.} 7.Be2 {Blocks the check and loses.} Nf3# {Checkmate on f3: this shows why 4.Nxe5 is a blunder. The safe reply is 4.Nxd4 exd4 5.O-O, with a pleasant game.}
+@line blackburne-safe | main | Blackburne: the safe reply 4.Nxd4 | positional,easy | You simply trade the knight and castle, ending up with a comfortable game against an unsound gambit. | Pick it: it is the correct answer to 3...Nd4.
+1.e4 e5 2.Nf3 Nc6 3.Bc4 Nd4
+4.Nxd4 {The safe move: you remove the knight and keep an extra tempo; no traps.} exd4 5.O-O {Castle: you are simply better developed. Plan from here: play d3 or c3, hit the d4 pawn and enjoy a healthy extra tempo.}

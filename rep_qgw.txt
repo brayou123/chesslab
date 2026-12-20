@@ -1,0 +1,109 @@
+@opening qgw | white | Queen's Gambit
+@idea
+You open with 1.d4 and meet ...d5 with 2.c4, offering a pawn to deflect Black's central pawn: if Black takes, you regain it easily and keep a bigger centre; if Black declines, you keep a lasting space advantage and play on the queenside. It is the classical, safest and most strategic way to play 1.d4: you develop with Nc3, Nf3 and e3 (or e4), castle, and use the open c-file and the minority attack or the central break. Against the other 1.d4 replies in this file (Nimzo-Indian, King's Indian, Grunfeld) you keep the same set-up with c4 and Nc3 and choose a main-line plan.
+Source note: moves are machine-checked for legality. Main/side labels, plans and explanations are from my own chess knowledge; none of the move orders in this file were checked against an external source. Treat the end of each line as a starting point and continue it in the Lichess opening explorer.
+@plans
+- Against the Queen's Gambit Declined: develop Nc3, Nf3 and Bg5, castle, and use the exchange cxd5 to start the minority attack (b4-b5) or the e4 break.
+- Against the Slav and Semi-Slav: play Nc3 and Nf3, recapture on c4 with the bishop and aim for e4; in the Meran you must know the forcing main line.
+- Against the Queen's Gambit Accepted: do not rush to take the pawn back; play e3, Bxc4 and O-O and fight for the centre with d4xc5 or e4.
+- Against Indian set-ups: keep a big centre (c4, d4, e4), develop Nc3 and Nf3, and choose the classical plan against the King's Indian or the quiet Rubinstein set-up against the Nimzo.
+@structure
+- QGD Exchange: symmetrical pawns d4 against d5; White can start a queenside minority attack (b4-b5) to create a weakness on c6; Black attacks on the kingside.
+- Orthodox QGD: White has a space advantage; Black must find the freeing break ...e5 or ...c5.
+- Slav: Black keeps the bishop outside the pawn chain; White tries to profit from the open c-file and development.
+- Nimzo and Grunfeld: White builds a big pawn centre; Black attacks it from the side or with ...c5.
+@keysquares
+- e4: your central break; getting e4 in usually gives White an advantage.
+- c5 and b5: key squares for the minority attack.
+- d5 and e5: central squares in the Exchange and Semi-Slav.
+- c4: after ...dxc4 you want to recapture with the bishop and keep the centre.
+@endgames
+- QGD Exchange endgames are slightly better for White if the minority attack creates a weak c6 pawn.
+- Grunfeld exchange endgames can be unpleasant because Black attacks the centre; keep the pieces active and do not trade into a worse structure.
+@mistakes
+- Taking on c4 with the wrong piece in the Semi-Slav and losing time.
+- Playing e4 too early in the Slav or Orthodox without being ready.
+- Trading the dark-squared bishop in the QGD Exchange without a plan and losing the bishop pair advantage.
+- Falling for the Albin Lasker Trap with 4.e3?? instead of 4.Nf3.
+@motifs
+- The minority attack b4-b5 against the Carlsbad structure.
+- The central break e4 supported by Nf3 and Nc3.
+- The pin Bg5 against the Nf6 and the capture on f6 that destroys Black's pawn structure.
+- The exchange sacrifice and c-file pressure in the Grunfeld.
+@themes
+Queens_Gambit_Declined | QGD puzzles | Lichess puzzles from Queen's Gambit Declined games (opening-specific set)
+Slav_Defense | Slav Defense puzzles | Lichess puzzles from Slav games (check that the set exists)
+pin | Pin | Bg5 pins against the Nf6
+fork | Fork | Knight forks after e4 and d5 breaks
+advancedPawn | Advanced pawn | The e5 and d5 pawn pushes
+@line qg-exchange | main | QGD Exchange: 4.cxd5 exd5 5.Bg5 (Carlsbad plan) | positional,solid,easy | A clean structure: you build Bg5, e3, Bd3, Qc2 and O-O, then start the minority attack with b4-b5. | Pick it as your main answer to the Queen's Gambit Declined.
+1.d4 {You take the centre and open the bishop on c1.} d5 {Black takes the centre too.}
+2.c4 [key] {The Queen's Gambit: you attack the d5 pawn with a flank pawn.} e6 {Black declines and supports d5 solidly.}
+3.Nc3 {You develop and add pressure on d5.} Nf6 {Black develops and defends d5.}
+4.cxd5 [key] {You exchange and give up the pawn tension; now you plan the minority attack.} exd5 {Black recaptures and opens the bishop on f8.}
+5.Bg5 [key] {You develop the bishop outside the pawn chain, pin the Nf6 against the queen and prepare e3 and Bd3.} Be7 {Black develops and unpins.}
+6.e3 {You support d4 and open the bishop f1.} c6 {Black prepares ...Bd6 or ...Nbd7 and keeps d5 solid.}
+7.Bd3 {The bishop eyes the kingside and prepares Nge2 and O-O.} Nbd7 {Black develops.}
+8.Qc2 {You support the Bd3 and prepare Nge2 and O-O-O or O-O.} O-O {Black castles.}
+9.Nge2 {You develop the knight to e2 so that f3 and e4 are possible and the bishop g5 is not blocked.} Re8 {Black prepares ...Nf8.}
+10.O-O {You castle.} Nf8 {The knight reroutes to e6 or g6.}
+11.Rab1 {You prepare the minority attack b4-b5.} a5 {Black stops b4.}
+12.a3 {You prepare b4 and keep the structure solid.} Ne6 {Plan from here: you continue with Bh4 or Bxf6 and Nf4; the minority attack with b4 is slow, so use the e4 break and play against the weak c6 pawn as the position needs; continue in the explorer.}
+@line qg-orthodox | main | Orthodox QGD: 4.Bg5 Be7 5.e3 O-O 6.Nf3 Nbd7 7.Rc1 c6 8.Bd3 | positional,complex | The classical main line: you pin the knight, develop quietly and wait for the break e4. | Pick it as your answer to the Orthodox set-up with 3...Nf6.
+1.d4 d5 2.c4 e6 3.Nc3 Nf6
+4.Bg5 {You pin the Nf6 and add pressure on d5 and e7.} Be7 {Black unpins.}
+5.e3 {You support d4 and free the bishop f1.} O-O {Black castles.}
+6.Nf3 {You develop the knight and protect d4.} Nbd7 {Black develops.}
+7.Rc1 {You put the rook on the c-file before Black plays ...c6.} c6 {Black solidifies d5.}
+8.Bd3 {You attack the c4 pawn only after Black takes: the bishop eyes h7 and supports e4.} dxc4 {Black takes the pawn.}
+9.Bxc4 {You recapture with the bishop.} Nd5 {Black trades the pinned pieces to free his game (Capablanca idea).}
+10.Bxe7 {You take the bishop.} Qxe7 11.O-O {You castle.} Nxc3 12.Rxc3 {You recapture with the rook and keep the c-file.} e5 {Plan from here: Black breaks free with ...e5; you continue with Qc2 or dxe5 ideas, keep the piece activity and the c-file; the position is balanced, so continue in the explorer.}
+@line qg-slav | main | Slav: 3.Nf3 Nf6 4.Nc3 dxc4 5.a4 Bf5 6.e3 e6 7.Bxc4 Bb4 | positional,solid | You stop ...b5 with a4, develop quickly and aim for e4 with a space advantage. | Pick it as your main answer to the Slav.
+1.d4 d5 2.c4
+c6 {The Slav: Black supports d5 and keeps the bishop free.}
+3.Nf3 {You develop and protect d4.} Nf6 4.Nc3 {You add pressure on d5 and e4.} dxc4 {Black takes the pawn.}
+5.a4 {You stop ...b5 and keep the pawn on c4 from being held.} Bf5 {Black develops the bishop outside the pawn chain.}
+6.e3 {You support d4 and prepare Bxc4.} e6 {Black solidifies.}
+7.Bxc4 {You regain the pawn with the bishop.} Bb4 {Black pins the knight.}
+8.O-O {You castle.} Nbd7 9.Qe2 {You prepare e4 and unpin.} Bg6 10.e4 {You take the centre with tempo.} O-O {Plan from here: you play Bd3 or Bd2 and look for e5 and Rd1; White has more space, so continue in the explorer.}
+@line qg-meran | side | Semi-Slav: Meran 4.Nc3 e6 5.e3 Nbd7 6.Bd3 dxc4 7.Bxc4 b5 | tactical,complex,risky | White accepts a sharp structure with e4-e5 and the knight sacrifice on b5. | Know it: a critical line; it requires memorised theory.
+1.d4 d5 2.c4 c6 3.Nf3 Nf6 4.Nc3
+e6 {The Semi-Slav: Black delays dxc4 and builds a solid centre.}
+5.e3 {You support d4 and open the bishop.} Nbd7 6.Bd3 {You develop and eye the h7 pawn.} dxc4 7.Bxc4 {You regain the pawn.} b5 {Black gains space and kicks the bishop.}
+8.Bd3 {The bishop retreats and keeps the queenside under pressure.} a6 {Black supports the b5 pawn.}
+9.e4 {You take the centre.} c5 {Black strikes at once.}
+10.e5 {You attack the knight on f6.} cxd4 11.Nxb5 {The key sacrifice: you take the pawn and open lines.} axb5 12.exf6 {You take the knight.} gxf6 {Plan from here: you play O-O and Qe2 and aim at the weak king and the open lines; this is deep theory, so check it in the explorer before relying on it.}
+@line qg-qga | side | Queen's Gambit Accepted: 2...dxc4 3.Nf3 Nf6 4.e3 e6 5.Bxc4 c5 | positional | You take back the pawn and fight for the centre with d4xc5 and e4. | Know it: Black takes the pawn so you do not need to defend it.
+1.d4 d5 2.c4
+dxc4 {The Queen's Gambit Accepted: Black takes the pawn.}
+3.Nf3 {You develop and prepare e3 and Bxc4.} Nf6 4.e3 {You open the bishop to take back the pawn.} e6 5.Bxc4 {You recapture the pawn.} c5 {Black strikes at d4.}
+6.O-O {You castle.} a6 7.a4 {You stop ...b5 and keep the bishop safe.} Nc6 8.Qe2 {You prepare Rd1 and keep d4 in the centre.} cxd4 9.Rd1 {You put the rook on the d-file.} Be7 10.exd4 {You recapture with the pawn and keep a strong centre.} O-O 11.Nc3 {Plan from here: you play Bg5, Be3 and d5 and aim for an IQP structure with active pieces; the position is balanced, so continue in the explorer.}
+@line qg-albin | side | Albin Counter-Gambit: 2...e5 3.dxe5 d4 4.Nf3 Nc6 5.g3 | positional | Black gambits a pawn for a space-gaining d4 pawn; you develop safely and keep the extra pawn. | Know it: a sharp but unsound gambit if you play accurately.
+1.d4 d5 2.c4
+e5 {The Albin Counter-Gambit: Black offers a pawn for activity.}
+3.dxe5 {You take the pawn.} d4 {Black pushes and cramps White.}
+4.Nf3 {The safest and best move: you develop and attack the e5 pawn from behind.} Nc6 {Black defends and attacks e5.}
+5.g3 {You prepare Bg2 and control the long diagonal.} Be6 6.Nbd2 {You develop the knight and prepare to take d4.} Qd7 7.Bg2 {Plan from here: you castle and play Nb3 or Nxd4 ideas.} O-O-O 8.O-O {Plan from here: you hold the extra pawn and trade pieces; Black has some compensation, so continue in the explorer.}
+@line qg-albin-trap | trap | Albin Lasker Trap: 4.e3?? Bb4+ 5.Bd2 dxe3 6.Bxb4? exf2+ | tactical | Avoid this: after 4.e3 Black wins with an underpromotion. | Learn it so you never fall for it.
+1.d4 d5 2.c4 e5 3.dxe5 d4
+4.e3 {A mistake: the move looks natural but it falls into the Lasker Trap.} Bb4+ {Black checks and aims for the trap.}
+5.Bd2 {You block the check; this is the move White must not follow up with 6.Bxb4.} dxe3 {Black takes the pawn.}
+6.Bxb4 {The losing move: you take the bishop and ignore the attack on f2.} exf2+ {Black takes f2 with check.}
+7.Ke2 {You are forced to go to e2.} fxg1=N+ {The underpromotion: a knight, not a queen, gives check and wins material; play 4.Nf3 instead.}
+@line qg-nimzo | main | Nimzo-Indian: 3...Bb4 4.e3 O-O 5.Bd3 d5 6.Nf3 c5 7.O-O (Rubinstein) | positional,complex | The classical answer: you build a solid centre with e3 and Bd3 and keep the bishop pair. | Pick it as your answer to the Nimzo-Indian.
+1.d4 Nf6 2.c4 {You gain space and fight for the centre.} e6 3.Nc3 {You develop and control e4.} Bb4 {The Nimzo-Indian: Black pins the knight and fights for e4.}
+4.e3 {The Rubinstein: you support d4 and develop the bishop.} O-O {Black castles.}
+5.Bd3 {You develop the bishop and eye h7.} d5 {Black takes the centre.}
+6.Nf3 {You develop and protect d4.} c5 {Black strikes at d4.}
+7.O-O {You castle.} Nc6 8.a3 {You ask the bishop and prepare to take the pair.} Bxc3 9.bxc3 {You recapture and keep the central pawn structure.} dxc4 10.Bxc4 {You take back the pawn.} Qc7 11.Bd3 {The bishop retreats and eyes h7.} e5 {Black strikes the centre.} 12.Qc2 {You support e4 and Bd3.} Re8 {Plan from here: you play e4 or Nxe5 ideas and use the bishop pair; both sides have chances, so continue in the explorer.}
+@line qg-kid | main | King's Indian: 3.Nc3 Bg7 4.e4 d6 5.Nf3 O-O 6.Be2 e5 7.O-O (Classical) | tactical,complex | You build the big centre, close the position with d5 and attack on the queenside with c5 while Black storms the kingside. | Pick it as your answer to the King's Indian.
+1.d4 Nf6 2.c4
+g6 {The King's Indian set-up.}
+3.Nc3 {You develop and control e4.} Bg7 4.e4 {You build the big centre.} d6 5.Nf3 {You develop and protect e4 and d4.} O-O 6.Be2 {You develop the bishop and prepare O-O.} e5 {Black strikes the centre.}
+7.O-O {You castle.} Nc6 8.d5 {You close the centre and gain space.} Ne7 9.Ne1 {You prepare f3 and Be3 and make room for the f-pawn.} Nd7 10.Be3 {You develop and watch c5.} f5 11.f3 {You support e4 and prepare Bf2.} f4 12.Bf2 {The bishop retreats and keeps the kingside safe.} g5 13.Nd3 {The knight heads for the queenside and supports c5.} Ng6 14.c5 {You start the queenside attack.} Rf6 {Plan from here: you play cxd6 and Rc1 and Black plays on the kingside with ...Rh6; the race is on and the exact theory is deep, so continue in the explorer.}
+@line qg-grunfeld | side | Grunfeld: 3...d5 4.cxd5 Nxd5 5.e4 Nxc3 6.bxc3 Bg7 7.Nf3 c5 8.Rb1 | tactical,complex | You take a big centre and press with the rook and bishop while Black attacks the centre. | Know it: the most testing reply to 1.d4 g6.
+1.d4 Nf6 2.c4 g6 3.Nc3
+d5 {The Grunfeld: Black strikes the centre at once.}
+4.cxd5 {You take the pawn.} Nxd5 5.e4 {You attack the knight and take the centre.} Nxc3 6.bxc3 {You recapture and have a big pawn centre.} Bg7 {Black attacks the centre.}
+7.Nf3 {You develop and protect d4.} c5 {Black strikes at d4.}
+8.Rb1 {You protect the b2 square and prepare to take the b7 pawn.} O-O 9.Be2 {You develop and prepare O-O.} cxd4 10.cxd4 {You recapture with the pawn.} Qa5+ 11.Qd2 {You offer the queen trade and keep the pawn centre.} Qxd2+ 12.Bxd2 {You recapture and keep the bishop pair.} b6 {Plan from here: you play O-O and Bf4 and use the centre and the b-file; Black attacks d4 with ...Bb7 and ...Rc8, so continue in the explorer.}

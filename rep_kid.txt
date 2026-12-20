@@ -1,0 +1,102 @@
+@opening kid | black | King's Indian
+@idea
+Against 1.d4 you play ...Nf6, ...g6 and ...Bg7: you let White build a big centre (pawns on c4, d4 and e4) and then attack it from the side, first with ...d6 and ...O-O, then with the pawn breaks ...e5 and ...c5, and often with a kingside pawn storm (...f5, ...f4, ...g5) when the centre closes. The bishop on g7 is your strongest piece: it looks at the long diagonal and it becomes monstrous when the centre opens. It is a fighting, double-edged defence where both sides attack on opposite wings; you must know your plans and your timing, not only the moves.
+Source note: moves are machine-checked for legality. The move orders of the Classical/Mar del Plata (3.Nc3 Bg7 4.e4 d6 5.Nf3 O-O 6.Be2 e5 7.O-O Nc6 8.d5 Ne7), Sämisch (5.f3), Four Pawns (5.f4 O-O 6.Nf3 c5), Averbakh (5.Be2 O-O 6.Bg5 h6) and Fianchetto (3.Nf3 Bg7 4.g3 O-O 5.Bg2 d6 6.O-O) were checked against a published source. The later moves of every line and all explanations are from my own chess knowledge and are not externally verified, so check the end of each line in the Lichess opening explorer.
+@plans
+- Classical and Mar del Plata: castle, play ...e5 and ...Nc6, answer d5 with ...Ne7, and then attack the king with ...Nd7, ...f5, ...f4 and ...g5 while White attacks on the queenside with c5.
+- Sämisch: you strike back against the f3 and Be3 setup with ...e5, ...c5 or the Panno set-up ...Nc6, ...a6 and ...Rb8.
+- Four Pawns: counter-attack the big centre at once with ...c5 and ...e6, aiming to blast it open.
+- Averbakh: ask the bishop with ...h6 and strike with ...c5 and ...e6 before White finishes development.
+- Fianchetto: keep a solid structure, develop ...Nbd7 or ...Nc6 and play ...e5 or ...c5 at the right moment.
+@structure
+- Your pawns: d6 and g6 with the bishop on g7; White has a big centre c4-d4-e4 which you will attack from the wings.
+- In the Mar del Plata the centre becomes blocked after d5: White plays on the queenside (c5), you play on the kingside (f5, f4, g5); timing decides.
+- In the Sämisch and Four Pawns White builds an even bigger centre; you must strike it at the right moment.
+@keysquares
+- e5: your central break; control it with ...Nc6 and ...Nd7.
+- f4 and g4: advanced squares for your kingside pawn storm in the Mar del Plata.
+- c5: White's queenside breakthrough square; you must be ready to answer c5 with ...dxc5 or ...Nf6-d7 ideas.
+- d4 and the long diagonal: your bishop aims at b2 once the centre opens.
+@endgames
+- King's Indian endgames are less comfortable than the middlegames; you want a dynamic attack, so avoid trading the queens and the bishop on g7 without a reason.
+- If White blocks the position and the pawn storm fails, you can end up with a worse endgame; evaluate when to open the game.
+@mistakes
+- Playing ...e5 too early in the Sämisch before the knight and king are safe.
+- Misjudging the timing of ...f5 and ...f4: if White attacks first on the queenside you are in trouble.
+- Trading your g7 bishop without a very good reason.
+- Not knowing the move order in the Four Pawns and falling for a pawn storm against your king.
+@motifs
+- The ...f5-f4 and ...g5 pawn storm against the king on g1.
+- The pawn sacrifice ...Nxe4 or ...c5 breaks to open the long diagonal.
+- ...Nh5-f4 and ...Bh3 attacking the king's position.
+- The exchange sacrifice ...Rxc3 in blocked positions.
+@themes
+Indian_Defense | Indian Defense puzzles | Lichess puzzles from Indian Defense games, a family that includes the King's Indian (opening-specific set)
+kingsideAttack | Kingside attack | The ...f5-f4 and ...g5 storm
+sacrifice | Sacrifice | Pawn and piece sacrifices around the long diagonal
+pin | Pin | Pins on the long diagonal and against the c3 knight
+advancedPawn | Advanced pawn | Advanced f4 and e4 pawns
+mateIn2 | Mate in 2 | Quick mating patterns against a king on g1
+@line kid-classical | main | Classical: 5.Nf3 O-O 6.Be2 e5 7.O-O Nc6 8.d5 Ne7 | tactical,complex | The main King's Indian: White closes the centre with d5 and you attack on the kingside with ...Nd7, ...f5, ...f4 and ...g5. | Pick it as your main answer to the classical set-up.
+1.d4 {White takes the centre.} Nf6 {You develop and control e4 without committing a pawn.}
+2.c4 {White adds the c-pawn.} g6 {You prepare ...Bg7 and the fianchetto.}
+3.Nc3 Bg7 {The bishop eyes the long diagonal and the centre.}
+4.e4 {White builds the big centre.} d6 {You prepare ...e5 and keep the bishop on g7 strong.}
+5.Nf3 O-O {You castle: the king is safe before the fight.}
+6.Be2 e5 {The thematic break: you strike at the centre at once.}
+7.O-O Nc6 {You pressure d4 and add a second attacker on the centre.}
+8.d5 Ne7 {The knight retreats to e7 and heads for g6 or e8; the centre is now closed.}
+9.Ne1 Nd7 {You prepare ...f5: the knight d7 gives room to the f-pawn and covers e5.}
+10.Be3 f5 {You launch the kingside attack at once.}
+11.f3 f4 {You gain space and attack: this is the Mar del Plata pawn storm.}
+12.Bf2 g5 {You push the pawn storm forward.}
+13.Nd3 Ng6 {Plan from here: you continue with ...Rf6 and ...Rh6 ideas, while White plays c5 on the queenside; the race is on and the exact theory is deep, so continue in the explorer.}
+@line kid-bayonet | side | Classical: 9.b4 Nh5 (Bayonet Attack) | tactical,complex | White attacks on the queenside at once with b4; you reroute the knight to h5-f4 and strike with ...f5. | Know it: a sharp alternative to 9.Ne1.
+1.d4 Nf6 2.c4 g6 3.Nc3 Bg7 4.e4 d6 5.Nf3 O-O 6.Be2 e5 7.O-O Nc6 8.d5 Ne7
+9.b4 {The Bayonet Attack: White starts the queenside attack right away.}
+Nh5 {The knight heads for f4, hitting the bishop and the kingside.}
+10.Re1 f5 {Plan from here: you continue with ...Nf4 or ...f4 ideas; the position is double-edged and White's queenside pawns are advanced, so you need a precise follow-up from the explorer.}
+@line kid-9nd2 | side | Classical: 9.Nd2 a5 | positional,complex | White keeps the centre closed and prepares c5; you stop b4 with ...a5 and play on. | Know it: a quieter way to handle the Mar del Plata.
+1.d4 Nf6 2.c4 g6 3.Nc3 Bg7 4.e4 d6 5.Nf3 O-O 6.Be2 e5 7.O-O Nc6 8.d5 Ne7
+9.Nd2 a5 {You stop b4 and keep the queenside under control. Plan from here: you continue with ...Nd7 and ...f5 depending on how White places his pieces.}
+@line kid-saemisch-panno | main | Sämisch: 5.f3 O-O 6.Be3 Nc6 7.Nge2 a6 8.Qd2 Rb8 (Panno) | positional,tactical | You prepare ...b5 or ...e5 and meet White's solid set-up with queenside play. | Pick it as your answer to 5.f3.
+1.d4 Nf6 2.c4 g6 3.Nc3 Bg7 4.e4 d6
+5.f3 {The Sämisch Variation: White supports e4 and prepares Be3 and Qd2.} O-O {You castle.}
+6.Be3 Nc6 {You pressure d4 and prepare ...a6 and ...Rb8.}
+7.Nge2 a6 {You prepare ...Rb8 and ...b5.}
+8.Qd2 Rb8 {Plan from here: you play ...b5 and ...e5 or ...Nd7 and ...e5; White castles long and the position is double-edged. Check the explorer for the move order.}
+@line kid-saemisch-e5 | side | Sämisch: 6.Be3 e5 7.Nge2 c6 8.Qd2 Nbd7 | positional | You play the central break at once and keep a solid pawn structure. | Know it: the classical way to answer the Sämisch.
+1.d4 Nf6 2.c4 g6 3.Nc3 Bg7 4.e4 d6 5.f3 O-O 6.Be3
+e5 {You strike at the centre immediately.}
+7.Nge2 c6 {You keep the structure solid and prepare ...Nbd7 and ...exd4.}
+8.Qd2 Nbd7 {Plan from here: you continue with ...a6 and ...b5, or ...exd4 and ...d5 ideas, and White castles long with an attack; both sides attack on opposite wings.}
+@line kid-saemisch-c5 | trap | Sämisch Gambit: 6.Be3 c5 | tactical,aggressive | You offer a pawn with ...c5 to open the centre and attack the queen and bishop. | Know it: a gambit line that is well regarded.
+1.d4 Nf6 2.c4 g6 3.Nc3 Bg7 4.e4 d6 5.f3 O-O 6.Be3
+c5 {The Sämisch Gambit: you offer a pawn to open the long diagonal and exploit White's loosening f3 move.}
+7.dxc5 dxc5 {You recapture and open the d-file.}
+8.Qxd8 Rxd8 {Plan from here: you aim at the weakness of the pawn on c5 and the d-file; the gambit has a good reputation, so continue the theory in the explorer.}
+@line kid-four-pawns | main | Four Pawns Attack: 5.f4 O-O 6.Nf3 c5 7.d5 e6 | tactical,complex | White builds the biggest centre; you attack it at once with ...c5 and ...e6 to blast it open. | Pick it as your answer to 5.f4.
+1.d4 Nf6 2.c4 g6 3.Nc3 Bg7 4.e4 d6
+5.f4 O-O {You castle and stay flexible.}
+6.Nf3 c5 {The main line: you attack the centre at once with a pawn.}
+7.d5 e6 {You challenge the d5 pawn and open the e-file.}
+8.Be2 exd5 {You take, opening the centre and the bishop.} 9.cxd5 Bg4 {Plan from here: you pin the Nf3 and continue with ...Nbd7 and ...Re8; White's pawns are big but exposed, so the game is sharp and the explorer is the place to continue.}
+@line kid-averbakh | main | Averbakh: 5.Be2 O-O 6.Bg5 h6 7.Bh4 c5 | tactical,complex | White prevents ...e5 with Bg5; you question the bishop with ...h6 and strike with ...c5 and ...e6. | Pick it as your answer to 5.Be2 and 6.Bg5.
+1.d4 Nf6 2.c4 g6 3.Nc3 Bg7 4.e4 d6
+5.Be2 O-O {You castle.}
+6.Bg5 h6 {You ask the bishop at once: the Zinnowitz idea, which gets a good game.}
+7.Bh4 c5 {You strike at the centre before White finishes development.}
+8.d5 e6 {You challenge the d5 pawn.}
+9.Qd2 exd5 {Plan from here: you take on d5 and recapture on ...Re8; the position is sharp and balanced; the explorer holds the deeper lines.}
+@line kid-fianchetto | main | Fianchetto: 3.Nf3 Bg7 4.g3 O-O 5.Bg2 d6 6.O-O Nbd7 | positional,solid | A quieter set-up; you keep your structure and play ...e5 or ...c5 at the right moment. | Pick it as your answer to the fianchetto.
+1.d4 Nf6 2.c4 g6 3.Nf3 Bg7 {The bishop eyes the long diagonal.}
+4.g3 O-O {You castle.}
+5.Bg2 d6 {You prepare ...e5 and keep the structure solid.}
+6.O-O Nbd7 {You develop the knight and prepare ...e5 and ...c6.}
+7.Nc3 e5 {You strike the centre.} 8.e4 c6 {You support d5-control and keep the structure.}
+9.h3 Qb6 {Plan from here: you hit d4 and b2 and keep the position dynamic; continue the theory in the explorer.}
+@line kid-fianchetto-nc6 | side | Fianchetto: 6...Nc6 7.Nc3 a6 8.h3 Rb8 | positional | You develop the knight to c6 and prepare ...a6 and ...Rb8 and ...b5. | Know it: the other main set-up against the fianchetto.
+1.d4 Nf6 2.c4 g6 3.Nf3 Bg7 4.g3 O-O 5.Bg2 d6 6.O-O
+Nc6 {You pressure d4 and prepare ...a6 and ...Rb8.}
+7.Nc3 a6 {You prepare ...Rb8 and ...b5.}
+8.h3 Rb8 {Plan from here: you continue with ...b5 and ...Bd7, aiming for queenside play while White keeps the structure; the exact lines are in the explorer.}

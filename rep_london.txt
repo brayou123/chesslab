@@ -1,0 +1,67 @@
+@opening london | white | London System
+@idea
+You answer almost everything with the same set-up: d4, Nf3, Bf4, e3, c3, Nbd2, Bd3 and O-O. You develop the dark-squared bishop outside the pawn chain before playing e3, build a solid pyramid with pawns on c3, d4 and e3, and keep a simple plan: castle, play Ne5 and f4 in the kingside, or break with c4 or e4 when Black allows. It is a system opening: you need to know far less theory than in main-line openings, but you must understand the typical plans and tactics (Black's ...Qb6 against b2, ...Nh5 against the bishop, ...c5 and ...Nc6 pressure on d4).
+Source note: moves are machine-checked for legality. Main/side labels, plans and explanations are from my own chess knowledge; none of the move orders in this file were checked against an external source. Treat the end of each line as a starting point and continue it in the Lichess opening explorer.
+@plans
+- Develop Bf4 early, then e3, Nf3, c3, Nbd2 and Bd3; castle short and keep the solid structure.
+- Play Ne5 and f4 or the kingside attack with Bxh7 ideas; use h3 to keep the bishop safe.
+- Against the Queen's pawn set-ups with ...c5 and ...Nc6, protect b2 with Qb3 or c3 and trade the dark bishops.
+- Keep the structure flexible: if Black plays ...Bd6, trade it with Bg3 and recapture with hxg3 to open the h-file.
+@structure
+- Pawns on c3, d4 and e3 with the bishop on f4: a solid pyramid; Black cannot easily attack the centre.
+- After Bg3 and hxg3 White gets an open h-file and a flexible kingside structure.
+- Against the King's Indian set-up, you keep a small space advantage and play on the queenside with Qb3 or on the kingside with Bd3 and Ne5.
+@keysquares
+- e5: the outpost for your knight; Black's ...f6 or ...Nbd7 stops it.
+- b2: the weak point; protect it with c3 and Qb3 or Qc1.
+- h4 and g3: the bishop's retreat squares after ...Nh5.
+- c4 and e4: your central breaks when Black blocks the centre.
+@endgames
+- London endgames are solid and equal, and you have a healthy structure; push the kingside majority and avoid trading into a worse bishop.
+- If Black plays ...Bd6 and trades the dark bishops, you get an open h-file after hxg3; use it for a kingside attack.
+@mistakes
+- Forgetting to protect b2 against ...Qb6 and ...c5 tricks.
+- Playing e3 before Bf4 and locking in the bishop.
+- Ignoring the ...Nh5 trick that attacks the bishop on f4 and wins a tempo.
+- Playing too passively and allowing ...e5 or ...c5 breaks that open the centre.
+@motifs
+- The pin and trade on f6 and the Bxh7 sacrifice when the knight and queen are lined up.
+- The knight outpost Ne5 supported by f4 and Bd3.
+- The hxg3 recapture opening the h-file after ...Bd6 and Bg3.
+- The queen trade Qb3 and Qxb6 breaking Black's attack on b2.
+@themes
+London_System | London System puzzles | Lichess puzzles from London System games (check that the set exists)
+pin | Pin | Bf4 and Bg5 pins against f6 and b8
+fork | Fork | Knight forks after Ne5 and Nb5
+kingsideAttack | Kingside attack | The Bd3-Qh5 attack with Bxh7
+mateIn2 | Mate in 2 | Quick mating patterns against the king on g8
+@line london-main | main | London vs ...d5 ...e6 ...c5: 6.Nbd2 Bd6 7.Bg3 O-O 8.Bd3 | positional,solid,easy | The standard set-up: pyramid c3-d4-e3, Bg3, Bd3 and Ne5 with f4 or Qe2. | Pick it as your main system against the Queen's pawn set-ups.
+1.d4 {You take the centre and open the bishop on c1.} d5 {Black takes the centre.}
+2.Nf3 {You develop and control e5.} Nf6 {Black develops.}
+3.Bf4 [key] {The London bishop: you develop it outside the pawn chain before playing e3.} e6 {Black solidifies and prepares ...Bd6.}
+4.e3 [key] {You support d4 and open the bishop f1.} c5 {Black strikes at d4.}
+5.c3 [key] {You support d4 and the b4 square.} Nc6 {Black adds pressure on d4.}
+6.Nbd2 {You develop and defend the centre; the knight heads for e5 or b3.} Bd6 {Black challenges the bishop f4.}
+7.Bg3 {You offer to trade the bishop and open the h-file after hxg3.} O-O {Black castles.}
+8.Bd3 {You develop the bishop and eye h7.} b6 {Black develops the bishop to b7.}
+9.O-O {You castle.} Bb7 10.Ne5 {The knight takes the outpost and supports f4 and Bxh7.} Qe7 {Plan from here: you play f4 or Qe2 and aim at the black king with Bxh7; the setup is easy to play and keeps a small edge, so continue in the explorer.}
+@line london-g6 | side | London vs the King's Indian set-up: ...g6 ...Bg7 | positional,solid | You keep the solid pyramid and a small space edge: Bf4, e3, h3, Be2 and c3 with Nbd2. | Know it: a simple and safe answer to Indian set-ups.
+1.d4 Nf6 2.Nf3 {You develop and keep the structure flexible.} g6 {Black prepares the fianchetto.}
+3.Bf4 {You develop the bishop first.} Bg7 4.e3 {You support d4.} O-O 5.h3 {You give the bishop f4 a retreat on h2 and stop ...Ng4.} d6 6.Be2 {You develop and prepare to castle.} Nbd7 7.O-O {You castle.} b6 8.c3 {You support d4 and prepare Nbd2 and Qb3.} Bb7 {Plan from here: you play Nbd2, Qb3 and Rfe1 and keep a small space advantage; Black plays ...c5 or ...e5 at the right moment, so continue in the explorer.}
+@line london-c5 | side | London vs the early ...c5: 1.d4 d5 2.Bf4 c5 3.e3 Nc6 4.c3 Qb6 | tactical | Black attacks b2 at once; you offer the queen trade with Qb3 and keep a healthy structure. | Know it: the sharpest way for Black to test the London.
+1.d4 d5
+2.Bf4 {You play the bishop first; this order stops ...Bf5 ideas and keeps both options.} c5 {Black strikes at d4 at once.}
+3.e3 {You support d4 and open the bishop.} Nc6 {Black adds pressure on d4.}
+4.c3 {You support d4 and the b4 square.} Qb6 {Black attacks b2 and the pawn on d4.}
+5.Qb3 {You offer the queen trade and defend b2.} c4 {Black attacks the queen.}
+6.Qxb6 {You trade queens and keep a healthy structure.} axb6 {Black recaptures and has doubled b-pawns.}
+7.Nd2 {You develop and prepare Ngf3 and e4.} Nf6 8.Ngf3 {You develop the second knight.} Bf5 {Plan from here: you play Be2 and O-O and prepare the e4 break; the structure is solid, so continue in the explorer.}
+@line london-bf5 | side | London vs the early ...Bf5: 2.Bf4 Nf6 3.e3 Bf5 4.Nf3 e6 5.Nh4 | tactical | Black develops the bishop outside; you trade it with Nh4 and keep the structure. | Know it: a common way for Black to mirror the London.
+1.d4 d5 2.Bf4
+Nf6 {Black develops.}
+3.e3 {You support d4 and open the bishop.} Bf5 {Black mirrors your bishop.}
+4.Nf3 {You develop and prepare Nh4.} e6 {Black solidifies.}
+5.Nh4 {You attack the bishop and prepare to trade it.} Bg6 {Black retreats the bishop.}
+6.Nxg6 {You take the bishop and damage Black's pawns.} hxg6 {Black recaptures and opens the h-file.}
+7.Nd2 {You develop and defend the centre.} c5 {Black strikes at d4.}
+8.c3 {You support d4 and keep the centre solid.} Nc6 9.Bd3 {You develop and trade the bishops.} Bd6 10.Bxd6 {You trade the bishops and keep the structure.} Qxd6 {Plan from here: you play O-O and Qf3 or Qc2 and aim for the open h-file; Black has doubled pawns on g6, so continue in the explorer.}

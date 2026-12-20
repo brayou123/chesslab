@@ -1,0 +1,76 @@
+@opening scandi | white | Scandinavian
+@idea
+After 1.e4 d5 you simply take the pawn with 2.exd5 and play to keep a small, safe advantage: Black must recapture with the queen (2...Qxd5) or the knight (2...Nf6), and you gain time or space. Against the queen you develop with tempo (Nc3, d4, Nf3, Bc4, Bd2) and keep a healthy lead in development; against the knight you either keep the extra pawn in the sharper gambits (Portuguese, Icelandic) or return it for a clear lead. Black's resources are solidity (...c6, ...Bf5, ...e6) or gambit play, so you should know the pawn-keeping lines precisely.
+Source note: moves are machine-checked for legality. The main line and the Portuguese, Icelandic-Palme and 3.Bb5+ move orders were checked against published opening sources; the explanations come from my chess knowledge. Lines stop where my confidence ends, so continue them in the Lichess opening explorer.
+@plans
+- Against 2...Qxd5 3.Nc3: gain tempi on the queen, play d4, Nf3, Bc4, Bd2 and castle (long or short); keep the centre and aim for a safe lead in development.
+- Against 3...Qa5: the main line with Bd2 and Qe2/O-O-O; against the sharp 7.Ne5, g4 and h4 try to storm the kingside.
+- Against 2...Nf6: either keep the pawn (Portuguese 4.f3, Icelandic 4.dxe6) or play 3.d4 and 4.c4 to gain space while Black loses time.
+- In all lines develop quickly and avoid grabbing too many pawns while Black has open lines against your king.
+@structure
+- Open centre with White's extra central presence; Black's queen comes out early so tempo play (Nc3, Bc4, Bd2) is the core idea.
+- In the Qa5 lines Black plays ...c6, ...Bf5, ...e6 for a compact structure; you have space and an easier attack if castling opposite.
+- In the Portuguese Gambit Black has given a pawn for development; you try to hold the extra pawn without being checkmated.
+@keysquares
+- c4/b5: the diagonal for Bc4 and Bb5+ checks.
+- d4/d5: the centre squares; d4 supports the whole set-up.
+- f7: a recurring target after Bc4 and Ng5.
+- h4/g4: your kingside space squares in the Ne5 line.
+@endgames
+- With the extra pawn after Portuguese or Icelandic lines, simplified endgames are good for you; avoid queen trades while you are undeveloped.
+- Against the quiet Qa5 lines, middlegame plans outweigh endgame thoughts, but a healthy structure usually gives you a long-term plus.
+@mistakes
+- Wasting time with the queen's bishop: the Bd2 and Be3 development matters.
+- Pushing g4/h4 before Black's queen and bishop are neutralised.
+- Allowing ...Qxd1+ or ...Bxf3 trades that give up your advantage in development.
+- Greed in the Portuguese Gambit: take care of your king first.
+@motifs
+- Tempo gains on the black queen with Nc3, Bd2, Be3 and Ne5.
+- Pins on the e-file and the long diagonal against the king.
+- The knight sacrifice or fork on f7 in open positions.
+- Pawn storms with g4-h4-h5 against a king on g8 or h7.
+@themes
+Scandinavian_Defense | Scandinavian Defense puzzles | Lichess puzzles from Scandinavian games (opening-specific set)
+pin | Pin | Pins on the e-file against the king and on the d-file against the queen
+fork | Fork | Knight forks on c3/e5 and f7
+hangingPiece | Hanging piece | Loose bishops and queens in the open centre
+sacrifice | Sacrifice | Pawn sacrifices and Nxf7 shots
+kingsideAttack | Kingside attack | g4-h4 pawn storms
+@line sc-qa5-main | main | Scandinavian: 2...Qxd5 3.Nc3 Qa5 main line | positional,solid,easy | The main line: you develop with tempo and aim for a comfortable edge in development with Bd2 and Qe2. | Pick it as your main answer to 2...Qxd5.
+1.e4 {You claim the centre.} d5 {The Scandinavian: Black challenges at once.}
+2.exd5 [key] {You take the pawn: Black must recapture and spend time.} Qxd5 {The queen recaptures and comes out early.}
+3.Nc3 [key] {Develops with tempo: the knight attacks the queen and prepares d4.}
+Qa5 {The most common retreat: the queen eyes e5 and c3.}
+4.d4 [key] {You take the centre and open lines; Black's queen eyes the Nc3 but you do not mind.}
+Nf6 {Black develops and eyes d5 and e4.}
+5.Nf3 {Develops and defends d4 and e5.} c6 {Black prepares ...Bf5 and a solid structure.}
+6.Bc4 [key] {The bishop eyes f7 and d5 and gets out before Black can harass it.} Bf5 {Black develops the bishop before ...e6.}
+7.Bd2 [key] {The bishop unpins the c3 knight from the queen and prepares Qe2 and long castling.}
+e6 {Black completes the compact set-up.}
+8.Qe2 {The queen prepares O-O-O and eyes e5 and b5.} Bb4 {Black pins the Nc3.}
+9.O-O-O {You castle long: your king is safe on the queenside and the rooks are ready.} Nbd7 {Plan from here: you have a lead in development and a safe king; play for Ne5, g4 or h4 ideas depending on Black's set-up, or the quiet 8.O-O. Check the explorer for the sharp continuations.}
+@line sc-qa5-ne5 | side | 7.Ne5 e6 8.g4!? Bg6 9.h4 (sharp pawn storm) | aggressive,tactical,risky | You skip Bd2 and use the knight on e5 and a pawn storm to attack the Bf5 at once. | Pick it if you like attacking play.
+1.e4 d5 2.exd5 Qxd5 3.Nc3 Qa5 4.d4 Nf6 5.Nf3 c6 6.Bc4 Bf5
+7.Ne5 {A sharper try: the knight centralises and prepares g4 to harass the bishop.}
+e6 {Black keeps solid.} 8.g4 {A pawn storm: you gain space and attack the bishop.} Bg6 9.h4 {The pawn threatens h5, trapping or at least harassing the bishop. Plan from here: you attack the kingside while Black counterattacks the centre; this is sharp and theory is exact, so check the explorer before relying on it.}
+@line sc-qd6 | side | Scandinavian: 3...Qd6 | positional,solid | Black retreats the queen to d6, which is more passive; you build a solid set-up with g3 and Bg2. | Know it: the other main retreat after 3.Nc3.
+1.e4 d5 2.exd5 Qxd5 3.Nc3
+Qd6 {A quieter queen retreat that keeps the diagonal open.}
+4.d4 {You take the centre.} Nf6 5.Nf3 {Develops and supports d4.} c6 6.g3 {Plan from here: g3, Bg2 and O-O complete the set-up; Ne5 and Bf4 become useful ideas, and you hold a small lasting edge.}
+@line sc-nf6 | main | Scandinavian: 2...Nf6 3.d4 Nxd5 4.c4 | positional | Black recaptures with the knight; you gain space with c4 and kick the knight. | Pick it as your main answer to 2...Nf6.
+1.e4 d5 2.exd5 Nf6 {Black recaptures with the knight instead of the queen.}
+3.d4 {You take the centre.} Nxd5 4.c4 {The pawn hits the knight and gains space; Black must retreat.}
+Nb6 {The knight retreats to b6.} 5.Nf3 {Plan from here: develop with Nc3, Be2 and O-O; your space and your centre are the assets.}
+@line sc-portuguese | trap | Portuguese Gambit: 3.d4 Bg4 4.f3 | aggressive,tactical,risky | Black plays 3...Bg4 sacrificing a pawn for quick development; you keep the pawn with 4.f3. | Know it: you must keep the pawn and the king safe.
+1.e4 d5 2.exd5 Nf6 3.d4
+Bg4 {The Portuguese Gambit: Black offers the pawn for development.}
+4.f3 {You attack the bishop and keep the extra pawn.} Bf5 {The bishop retreats.}
+5.Bb5+ {A check that gains a tempo.} Nbd7 6.c4 {Plan from here: you keep the extra pawn and a big centre; Black has active pieces and tricks around ...e6 and ...c6, so complete development with Nc3 and avoid early queen trades.}
+@line sc-icelandic | side | Icelandic-Palme Gambit: 3.c4 e6 4.dxe6 Bxe6 5.Nf3 | tactical,complex | Black plays ...e6 for development and gambit lines; you accept and develop. | Know it: a sharp but known line.
+1.e4 d5 2.exd5 Nf6 3.c4 {Instead of d4 you challenge the centre with the c-pawn; if Black plays the gambit ...e6 you must know the answer.}
+e6 {The Icelandic-Palme Gambit: Black offers the d5 pawn for development.}
+4.dxe6 {You take the pawn: you are a pawn up, so you must be careful.} Bxe6 5.Nf3 {Plan from here: you develop with Nc3, Be2 and O-O, keeping the extra pawn; Black has activity, so know the follow-ups in the explorer.}
+@line sc-bb5 | side | Scandinavian: 3.Bb5+ Bd7 4.Bxd7+ Qxd7 5.c4 | positional,easy | You check first, trade the bishop and keep the extra pawn with c4. | Pick it as a simple, safe way to keep the pawn.
+1.e4 d5 2.exd5 Nf6
+3.Bb5+ {A check that forces Black to react and avoids most of the theory.} Bd7 {Black blocks with the bishop.}
+4.Bxd7+ {You trade the bishop.} Qxd7 5.c4 {Plan from here: you keep the pawn and have a space advantage; develop with Nc3, Nf3 and d4, and avoid allowing ...Nxd5 or ...b5 tricks.}

@@ -1,0 +1,96 @@
+@opening ruy | white | Ruy Lopez
+@idea
+After 1.e4 e5 2.Nf3 Nc6 you play 3.Bb5: you pressure the knight that defends e5 and prepare to castle and build the centre with c3 and d4. It is the most classical and deepest opening of 1.e4 e5. White does not win a pawn at once (Bxc6 and Nxe5 is met by ...Qd4 or ...Qg5 tricks); the plan is long-term: keep the tension, build a big centre, and use the slight space and initiative. In the Closed Ruy (3...a6 4.Ba4 Nf6 5.O-O Be7 6.Re1 b5 7.Bb3 d6 8.c3 O-O 9.h3) you play a slow strategic game; against the Berlin you head for a calm endgame; against the Marshall you must know a concrete forcing line.
+Source note: moves are machine-checked for legality. Main/side labels, plans and explanations are from my own chess knowledge; none of the move orders in this file were checked against an external source. Treat the end of each line as a starting point and continue it in the Lichess opening explorer.
+@plans
+- Closed Ruy: castle, play Re1, c3 and d4, keep the bishop on b3 (or c2 after ...Na5), and use h3 to prevent ...Bg4; later manoeuvre Nbd2-f1-g3 and play for d4-d5 or a kingside attack.
+- Against the Berlin: trade queens with d4 and dxe5, then use your better pawn structure (Black has doubled c-pawns) in the endgame; play Nc3, h3, b3 and Bb2.
+- Against the Open Ruy (5...Nxe4): play d4, Bb3 and c3 or Nbd2, and defend the e5 pawn tactics; the position is open and concrete.
+- Exchange Variation: you give up the bishop pair for a healthy kingside pawn majority; aim for an endgame with 4 against 3 on the kingside.
+@structure
+- Closed Ruy: your e4 pawn against Black's e5; central tension on d4/e5; White has a small space advantage, Black has a solid structure.
+- Berlin endgame: Black has the bishop pair and doubled pawns on the c-file; White has a healthy kingside majority and the better pawn structure.
+- Exchange: you have a kingside pawn majority (e4, f2, g2, h2 against e5, f7, g7, h7 after the capture) and Black has the bishop pair.
+@keysquares
+- e5 and d4: the central tension; do not release it without a reason.
+- f5 and g5: outposts for your knights in the Closed Ruy after Nbd2-f1-g3.
+- d5: the thematic break once your pieces are ready.
+- c4: Black's key square after ...c5 and ...Nc6; control it with Nbd2 and a3-b4 ideas.
+@endgames
+- Berlin endgame: slightly better for White because of the structure; play for the kingside pawn majority and put your king on e2.
+- Exchange Variation: the kingside majority gives you real winning chances when queens are traded.
+@mistakes
+- Playing Bxc6 and Nxe5 at once in the Open Ruy without checking ...Qd4 or ...Qg5 tactics.
+- Forgetting h3 in the Closed Ruy and letting ...Bg4 pin the knight and pile up pressure on d4.
+- Playing d4 too early and releasing the tension when Black can recapture with ...exd4 and gain space.
+- Not knowing the Marshall: a quiet 8.c3 allows ...d5 and a forcing line with a pawn sacrifice.
+@motifs
+- The pin Bb5 against Nc6 and the threat Bxc6 followed by Nxe5.
+- The d4 break supported by c3, with the queen on c2 and knights on d2 and f3.
+- The Marshall attack: ...d5 and ...Nxd5 with ...Qh4 against the king.
+- The Berlin: 4...Nxe4 5.d4 and the queen trade Qxd8+.
+@themes
+Ruy_Lopez | Ruy Lopez puzzles | Lichess puzzles from Ruy Lopez games (opening-specific set)
+pin | Pin | Bb5, Bg5 and Bg4 pins decide many Ruy Lopez positions
+fork | Fork | Knight forks on e5, c7 and f7
+kingsideAttack | Kingside attack | The Marshall attack and plans after Re1 and Nbd2-f1-g3
+advancedPawn | Advanced pawn | The d5 and e5 pawn breaks
+@line ruy-closed | main | Closed Ruy: 9.h3 Nb8 (Breyer) | positional,solid,complex | The classic Ruy battle: slow manoeuvring, a space advantage and the d4 break. | Pick it as your main line against 3...a6.
+1.e4 {You claim the centre and open lines for the bishop and queen.} e5 {Black mirrors.}
+2.Nf3 {You attack e5 and develop.} Nc6 {Black defends e5.}
+3.Bb5 [key] {The Ruy Lopez: you pin the knight against the king in some lines and threaten Bxc6 followed by Nxe5.} a6 {Morphy's Defence: Black asks the bishop at once.}
+4.Ba4 [key] {You keep the bishop on the diagonal and avoid the exchange.} Nf6 {Black develops and attacks e4.}
+5.O-O [key] {You castle and let the e4 pawn go for a moment: after ...Nxe4 you have d4 and Re1 with a strong initiative.} Be7 {Black defends the e5 pawn indirectly and prepares castling.}
+6.Re1 {You defend e4 and prepare c3 and d4.} b5 {Black attacks the bishop and wins space.}
+7.Bb3 {The bishop retreats to the h2-b8 diagonal and eyes f7.} d6 {Black solidifies e5 and frees the bishop.}
+8.c3 [key] {You prepare d4 and give the bishop a retreat on c2; this is where Black decides between ...O-O and ...Na5.} O-O {Black castles.}
+9.h3 [key] {You stop ...Bg4 and keep the pin on the knight from being a nuisance; the Closed Ruy main line.} Nb8 {The Breyer: the knight reroutes to d7 and Black prepares ...c5 with a flexible structure.}
+10.d4 {You occupy the centre; now e5 is under pressure and Black must decide how to hold it.} Nbd7 {The knight supports e5 and prepares ...Bb7 and ...c5.}
+11.Nbd2 {You develop the last minor piece and prepare Nf1-g3.} Bb7 12.Bc2 {The bishop goes to its ideal diagonal aimed at the kingside.} Re8 13.Nf1 {The knight reroutes to g3 and eyes f5 and h4.} Bf8 14.Ng3 {The knight reaches g3: it supports e4 and prepares Nf5.} g6 15.a4 {Plan from here: a4 attacks the b5 pawn and prepares Bg5 and d5; aim for the d5 break or a kingside attack. The position is strategic and rich, so continue in the explorer.}
+@line ruy-chigorin | side | Closed Ruy: 9...Na5 (Chigorin) | positional,complex | Black attacks the bishop and plans ...c5; you retreat to c2 and fight in the centre. | Know it: the other main reply to 9.h3.
+1.e4 e5 2.Nf3 Nc6 3.Bb5 a6 4.Ba4 Nf6 5.O-O Be7 6.Re1 b5 7.Bb3 d6 8.c3 O-O 9.h3
+Na5 {The Chigorin: the knight kicks the bishop and heads for c4.}
+10.Bc2 {The bishop retreats to c2, keeps the diagonal and prepares d4.} c5 {Black strikes in the centre.}
+11.d4 {You fight for the centre at once.} Qc7 {Black defends the knight and eyes d4.}
+12.Nbd2 {You develop and defend e4.} cxd4 13.cxd4 {You recapture and keep a big centre.} Nc6 {Black returns the knight to the centre and attacks d4.}
+14.Nb3 {The knight attacks a5 and clears the d2 square for the other knight.} a5 15.Be3 {You develop and defend d4.} a4 16.Nbd2 {The knight retreats and defends e4.} Bd7 {Plan from here: you recentre with Rc1 and Qe2; both sides have chances, so check the exact theory in the explorer.}
+@line ruy-marshall | main | Marshall Attack: 7...O-O 8.c3 d5 | tactical,aggressive,complex | Black sacrifices a pawn for a strong attack; you must know the line and survive it. | Know it: Black often plays it when you play 8.c3.
+1.e4 e5 2.Nf3 Nc6 3.Bb5 a6 4.Ba4 Nf6 5.O-O Be7 6.Re1 b5 7.Bb3
+O-O {Black castles and prepares the Marshall.}
+8.c3 {You prepare d4 and give the bishop a retreat square.} d5 {The Marshall Attack: Black strikes the centre and offers a pawn.}
+9.exd5 {You accept the pawn.} Nxd5 {Black recaptures and eyes the king.}
+10.Nxe5 {You take the pawn; the critical test.} Nxe5 {Black takes the knight.}
+11.Rxe5 {You take the knight with the rook and keep the extra pawn.} c6 {Black supports d5 and prepares ...Bd6.}
+12.d4 {You hit the centre and open the bishop on c1.} Bd6 {Black attacks the rook.} 13.Re1 {The rook retreats to e1.} Qh4 {The attack on the king begins.} 14.g3 {You attack the queen.} Qh3 {Black goes for the kingside.}
+15.Be3 {You develop and defend the dark squares.} Bg4 {Black adds a piece to the attack.} 16.Qd3 {You defend f1 and g2.} Rae8 17.Nd2 {You develop and defend the king.} Re6 18.a4 {Plan from here: you hit the b5 pawn with a4 and defend the king with Be3 and Nd2-f3; the line is very concrete and fully known to engines, so learn it in the explorer before relying on it.}
+@line ruy-anti-marshall | side | Anti-Marshall: 7...O-O 8.h3 | positional,solid | You avoid the Marshall by playing h3 first and keeping a slow, strategic position. | Know it: the practical choice against players who love the Marshall.
+1.e4 e5 2.Nf3 Nc6 3.Bb5 a6 4.Ba4 Nf6 5.O-O Be7 6.Re1 b5 7.Bb3 O-O
+8.h3 {You skip the quick c3 and avoid ...d5 for the moment; you prefer a slow d3 set-up.} Bb7 9.d3 {You play a solid set-up and keep the centre flexible.} d6 10.c3 {You give the bishop the c2 square.} Na5 11.Bc2 {The bishop retreats and keeps the diagonal.} c5 12.Nbd2 {You develop the last piece and prepare Nf1.} Qc7 13.Nf1 {Plan from here: Ng3 and Bg5, then break with d4 or a4; the position is slow, so continue in the explorer.}
+@line ruy-berlin | main | Berlin: 3...Nf6 4.O-O Nxe4 5.d4 Nd6 6.Bxc6 dxc6 7.dxe5 Nf5 8.Qxd8+ Kxd8 | positional,solid | You trade queens early and play for a small endgame advantage with a healthy structure. | Pick it as your main answer to the Berlin.
+1.e4 e5 2.Nf3 Nc6 3.Bb5
+Nf6 {The Berlin Defence: a solid, drawish reply that Kramnik used against Kasparov.}
+4.O-O {You castle and ignore the threat on e4.} Nxe4 {Black takes the pawn.}
+5.d4 {You open the centre and threaten e5 tricks.} Nd6 {The knight retreats and attacks the bishop.}
+6.Bxc6 {You damage Black's pawn structure with the doubled c-pawns.} dxc6 7.dxe5 {You take the pawn and attack the knight.} Nf5 {The knight attacks the queen.} 8.Qxd8+ {You trade queens and reach the favourable endgame.} Kxd8 {Queens are traded: the Berlin endgame.}
+9.Nc3 {You develop and put pressure on the centre and the d-file.} Ke8 {The king steps off the d-file.} 10.h3 {You stop ...Bg4 and ...Ng4 ideas.} Bd7 11.b3 {You prepare Bb2.} h6 12.Bb2 {The bishop aims at the long diagonal.} Be6 13.Rad1 {You take the d-file.} Be7 14.Ne2 {Plan from here: you play Ng3 and Nxf5 ideas, and push your kingside majority; Black has the bishop pair, so avoid trading pieces without a plan.}
+@line ruy-open | side | Open Ruy: 5...Nxe4 6.d4 b5 7.Bb3 d5 8.dxe5 Be6 | tactical,complex | Black takes e4 and an open fight follows; you play d4 and keep the initiative with c3. | Know it: a sharp alternative to 5...Be7.
+1.e4 e5 2.Nf3 Nc6 3.Bb5 a6 4.Ba4 Nf6 5.O-O
+Nxe4 {The Open Ruy: Black takes the pawn at once.}
+6.d4 {You strike the centre; the knight on e4 is the target.} b5 7.Bb3 {The bishop retreats and keeps the diagonal against f7.} d5 {Black supports the knight with a pawn.}
+8.dxe5 {You take the pawn and attack the knight indirectly.} Be6 {The bishop supports d5 and the knight.}
+9.c3 {You support the d4 square and prepare Bc2.} Be7 10.Nbd2 {You challenge the knight on e4.} O-O 11.Bc2 {You attack the knight and keep the bishop safe.} Bf5 {Plan from here: you use Nb3 and Nd4 ideas to challenge the knight; the position is open and concrete, so continue in the explorer.}
+@line ruy-exchange | side | Exchange: 4.Bxc6 dxc6 5.O-O f6 | positional | You give up the bishop pair for a healthy kingside pawn majority and a simple plan. | Pick it if you want a clear endgame plan.
+1.e4 e5 2.Nf3 Nc6 3.Bb5 a6
+4.Bxc6 {You trade the bishop for the knight and damage Black's pawn structure.} dxc6 {Black takes with the d-pawn and gets the bishop pair.}
+5.O-O {You castle and wait: Black cannot keep the pawn on e5 for free.} f6 {Black defends e5 and keeps the structure.}
+6.d4 {You open the centre at once.} exd4 7.Nxd4 {You recapture and centralise the knight.} c5 {Black attacks the knight.} 8.Nb3 {The knight retreats and invites the queen trade.} Qxd1 9.Rxd1 {You recapture with the rook and take the open file.} Bg4 10.f3 {You attack the bishop.} Be6 11.Nc3 {Plan from here: you play Be3 and Nd2 ideas and aim for a kingside majority endgame; Black has the bishop pair, so avoid opening the position too soon.}
+@line ruy-schliemann | trap | Schliemann (Jaenisch): 3...f5 | tactical,aggressive | Black counter-attacks with ...f5; you must know the correct answer 4.Nc3 and keep your king safe. | Know it: a sharp gambit-like line.
+1.e4 e5 2.Nf3 Nc6 3.Bb5
+f5 {The Schliemann: Black strikes at e4 at once.}
+4.Nc3 {You develop and prepare Nxe4.} fxe4 5.Nxe4 {You take the pawn back.} d5 {Black hits the knight and the bishop.}
+6.Nxe5 {You take e5 and fight for the centre.} dxe4 7.Nxc6 {You win a piece and attack the queen.} Qg5 {Black attacks g2 and the knight on c6.} 8.Qe2 {You defend the position and prepare to hit the queen.} Nf6 {Plan from here: you play Nxa7+ or Ne5 ideas and Be3 to catch the queen; this is very sharp and deep theory, so check it in the explorer.}
+@line ruy-steinitz | side | Steinitz Deferred: 3...a6 4.Ba4 d6 5.c3 | positional,solid | Black plays a solid ...d6 and ...Bd7; you build the d4 centre and keep a small edge. | Know it: a solid reply that you may meet often.
+1.e4 e5 2.Nf3 Nc6 3.Bb5 a6 4.Ba4
+d6 {The Steinitz Deferred: Black delays ...Nf6.}
+5.c3 {You prepare d4 and give the bishop a retreat.} Bd7 6.d4 {You take the centre.} Nge7 {Black avoids the pin on the knight.}
+7.Bb3 {You keep the bishop on the diagonal and prepare O-O.} h6 8.Nbd2 {You develop the last minor piece.} Ng6 {Plan from here: you play O-O and Re1, and keep the tension; Black is very solid, so be patient and look for the d5 break.}

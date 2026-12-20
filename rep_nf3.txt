@@ -1,0 +1,97 @@
+@opening nf3 | black | 1.Nf3 Systems (Black)
+@idea
+Against 1.Nf3 you use a flexible response that can transpose to familiar 1.d4 or English structures. The most reliable starting point is 1...d5, taking central space immediately. You can also use 1...Nf6 when you want to keep ...e6, ...g6 and ...c5 available, but you must recognise when White is steering into a Réti or English setup.
+Source note: these are practical move-order routes. Use the Lichess opening explorer to check exact theory beyond the final positions.
+@plans
+- Against 2.g3, develop ...Nf6, ...e6 and ...Be7, then castle and challenge the centre with ...c5.
+- Against 2.c4, choose ...e6 and ...d5 for a Queen's Gambit structure or ...c5 for a symmetrical English.
+- Against 2.d4, transpose to your Queen's Gambit Declined or Indian repertoire rather than improvising.
+- Do not play ...d5 blindly if White has already built a favourable Réti setup with c4 and g3; develop and challenge the centre.
+@structure
+- 1...d5 gives immediate central control and can transpose to the Queen's Gambit or Réti.
+- ...Nf6 and ...e6 create a flexible structure that can become a QGD or Nimzo-Indian type position.
+- ...c5 can create a symmetrical English if White plays c4.
+@keysquares
+- d5: the central square you claim with 1...d5.
+- e4: the square Black contests with ...Nf6 and ...c5.
+- c4: White's main queenside expansion square.
+- e5: a useful outpost after the centre is fixed.
+@endgames
+- In QGD-type positions, the freeing break ...c5 is often more important than immediate exchanges.
+- In symmetrical English structures, central control and minor-piece activity decide more than pawn count.
+@mistakes
+- Allowing White to play e4 uncontested.
+- Failing to recognise a transposition into the QGD or English.
+- Pushing ...c5 before development and allowing dxc5 with tempo.
+- Fianchettoing automatically when White has already occupied the centre.
+@motifs
+- ...c5 break against a Réti or English centre.
+- ...Bb4 pin in Nimzo-Indian move orders.
+- ...dxc4 followed by ...b5 or ...c5 when the pawn can be held safely.
+@themes
+Reti_Opening | Réti Opening puzzles | Lichess puzzles from Réti Opening games
+pin | Pin | ...Bb4 pins in Nimzo-Indian structures
+fork | Fork | Knight forks around e4 and d4
+hangingPiece | Hanging piece | Loose pieces after central exchanges
+@line nf3-d5 | main | Réti: 1.Nf3 d5 2.g3 Nf6 3.Bg2 e6 | positional,solid | You claim the centre and build a QGD-style setup against White's fianchetto. | Pick it as your main answer to 1.Nf3.
+Nf3
+d5 {You claim central space immediately.}
+g3 {White prepares a kingside fianchetto.}
+Nf6 {You develop and control e4.}
+Bg2 {White fianchettoes.}
+e6 {You support d5 and prepare ...Be7.}
+O-O
+Be7 {You develop and prepare to castle.}
+d3
+O-O {You secure the king.}
+Nbd2
+c5 {You challenge White's centre and gain space.}
+e4
+Nc6 {Plan from here: continue with ...b6 or ...d4 according to White's centre; you have a sound QGD/Réti structure.}
+@line nf3-c5 | side | Réti: 1.Nf3 Nf6 2.c4 c5 | positional,flexible | You meet the English move order symmetrically and keep the position balanced. | Choose it when White commits to c4.
+Nf3
+Nf6 {You develop the knight and control e4.}
+c4
+c5 {You mirror the c-pawn and contest d4.}
+Nc3
+Nc6 {You develop and control d4.}
+g3
+g6 {You prepare ...Bg7.}
+Bg2
+Bg7 {You complete the fianchetto.}
+O-O
+O-O {You castle.}
+d3
+d6 {Plan from here: develop ...Be6 and ...Qd7, or prepare ...Rb8 and ...b5; keep the central tension and watch d4.}
+@line nf3-qgd | side | Réti to QGD: 1.Nf3 Nf6 2.c4 e6 3.d4 d5 | positional,solid | You transpose to your Queen's Gambit Declined structure when White plays d4. | Pick it if you want to reuse your QGD plans.
+Nf3
+Nf6 {You develop the knight and control e4.}
+c4
+e6 {You play e6 to improve your position and support the plan.}
+d4
+d5 {You establish the QGD centre.}
+Nc3
+Be7 {You develop and prepare to castle.}
+Bg5
+O-O {You castle before resolving the tension.}
+e3
+h6 {You ask the bishop to decide.}
+Bh4
+b6 {You prepare ...Bb7.}
+Bd3
+Bb7 {Plan from here: continue with ...Nbd7 and ...c5; you have reached a standard QGD structure.}
+@line nf3-nimzo | side | Réti to Nimzo-Indian: 1.Nf3 Nf6 2.c4 e6 3.Nc3 Bb4 | positional,complex | You pin the c3-knight and steer the game toward Nimzo-Indian structures. | Know it when White develops Nc3 before d4.
+Nf3
+Nf6 {You develop the knight and control e4.}
+c4
+e6 {You play e6 to improve your position and support the plan.}
+Nc3
+Bb4 {You pin the knight and control e4.}
+Qc2
+O-O {You castle and keep the pin.}
+a3
+Bxc3 {You exchange and damage White's pawn structure.}
+Qxc3
+b6 {You prepare ...Bb7 and control the long diagonal.}
+g3
+Bb7 {Plan from here: develop ...d5 or ...c5 depending on White's centre; you have exchanged the bishop for the knight and can target the light squares.}
